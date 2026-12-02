@@ -319,8 +319,8 @@ def mensagem_correcao_auditoria(rel, episodio=None):
         "(empurra, segura, trava, corrige). PROIBIDO nos planos e reacoes: stays, "
         "waits, watches, stands by, looks on, observa, acompanha, espera — isso "
         "derruba a nota de render e reprova o episodio.\n"
-        "- Som bucal MODERADO: no maximo 1 por clipe, em 2-5 dos 6 clipes — NUNCA em "
-        "todos, NUNCA zero.\n"
+        "- Som bucal MODERADO: no maximo 1 por clipe, em 2-4 dos 6 clipes — NUNCA em "
+        "todos, NUNCA em menos de 2.\n"
         "- Nada de N/A na musica.\n\n"
         "PROBLEMAS DO AUDITOR:\n" + "\n".join(linhas) +
         "\n\nRESUMO DO AUDITOR: " + str(r.get("resumo", ""))[:1200])
@@ -375,8 +375,9 @@ def main():
                          "a MESMA família de objeto_gag volta em 2+ clipes com física "
                          "diferente (arco); gag/planos com verbo físico visível; "
                          "nada de 'precisely'; planos[1] com 20-95 palavras e os dois "
-                         "corpos agitando; som com 4-6 eventos (material + evento), som "
-                         "bucal opcional (no máximo 1, quando tiver função); "
+                         "corpos agitando; som com 4-6 eventos (material + evento); som "
+                         "bucal MODERADO: max 1 por clipe, em 2-4 dos 6 clipes (nunca em "
+                         "todos, nunca em menos de 2) - onde tiver funcao de acting; "
                          "gesto-assinatura no máximo 3x no episódio inteiro.")},
         ]
 
@@ -450,7 +451,7 @@ def main():
                     "JSON COMPLETO corrigido, preservando as correcoes de causalidade/"
                     "fisica e resolvendo:\n" + lista + extra +
                     "\nLembre: em todo plano os DOIS corpos agem fisicamente (nunca "
-                    "stays/waits/watches); som bucal moderado (2-5 de 6 clipes).")},
+                    "stays/waits/watches); som bucal moderado (2-4 de 6 clipes, minimo 2).")},
             ]
             j = gerar(pieces, fcfg, mensagens)
             (EPISODIOS / "_ultima_geracao.json").write_text(

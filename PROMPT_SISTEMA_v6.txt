@@ -614,7 +614,9 @@ Campos canônicos (contrato do cérebro de comédia):
 clipe 2: nome curto do objeto/estado do clipe anterior, verbatim como aparece no
 `estado_out` ou no `objeto_gag` anterior), `planos` (2–3), `gag` (PT, 1 linha),
 `objeto_gag`, `fisica`, `reacao` (PT, descreve braços/pernas/ombros/coluna/boina/
-bigode — nunca só "olham"), `som` (PT, 4–6 eventos; som bucal moderado, no máximo 1, quando tiver função),
+bigode — nunca só "olham"), `som` (PT, 4–6 eventos; som bucal MODERADO: no
+máximo 1 por clipe, presente em 2–4 dos 6 clipes do episódio — nunca em todos,
+nunca em menos de 2; escolha os clipes em que o bucal tem função de acting),
 `overall_soundscape` (EN), `non_diegetic_music` (EN, instrumental), `causa`, `efeito`,
 `payoff`, `escala` (objeto|parede|piso|teto).
 
