@@ -1,0 +1,191 @@
+{
+  "auditoria": {
+    "status": "CORRECAO_NECESSARIA",
+    "nota_geral": 8.0,
+    "notas": {
+      "estetica": 8.5,
+      "personagens": 8.0,
+      "acting_gags": 8.0,
+      "continuidade": 8.5,
+      "causalidade": 7.5,
+      "ritmo": 7.5
+    },
+    "falhas_criticas": 0,
+    "falhas_altas": 1,
+    "falhas_medias": 4,
+    "falhas_baixas": 4,
+    "camadas": {
+      "estrutural": {
+        "status": "CORRECAO_NECESSARIA",
+        "falhas_criticas": 0,
+        "falhas_altas": 0
+      },
+      "narrativa": {
+        "status": "CORRECAO_NECESSARIA",
+        "falhas_criticas": 0,
+        "falhas_altas": 0
+      },
+      "visual_fisica": {
+        "status": "CORRECAO_NECESSARIA",
+        "falhas_criticas": 0,
+        "falhas_altas": 1
+      }
+    }
+  },
+  "problemas": [
+    {
+      "clipe": 3,
+      "severidade": "MEDIO",
+      "campo": "shots[2] / solucao_errada / objetos_plantados",
+      "problema": "A espuma compressivel (material correto) e exibida e testada no clipe 2 e nunca e instalada nem retirada do banco; a 'troca' declarada em solucao_errada nao ocorre em quadro e a medicao da regua (clipe 2) nao tem uso posterior. O servico nao chega a ser executado com o material certo nem ha substituicao encenada.",
+      "evidencia": "Clipe 2: 'JUCA presses one end of the foam gasket against the bench with his right thumb and lifts his thumb; the foam springs back' e 'TEO sets the wooden ruler across the front seat of the rim'. Clipe 3 aplica a fita sem nenhum gesto sobre a espuma; estado_out 3-6 mantem 'foam gasket ... lie on the bench'. solucao_errada diz 'JUCA troca a espuma compressivel por uma fita'.",
+      "correcao_sugerida": "No clipe 3, plano 2 (00:03.500): JUCA afasta a espuma ao longo do banco com a mao esquerda e coloca a fita no lugar dela, na mesma acao em que pressiona a fita no aro; ajustar solucao_errada para 'descarta a espuma e escolhe a fita'.",
+      "campos_dependentes": [
+        "shots[2].planos[1].texto",
+        "solucao_errada",
+        "objetos_plantados",
+        "estado_out do clipe 3"
+      ]
+    },
+    {
+      "clipe": 5,
+      "severidade": "ALTO",
+      "campo": "set_historia / shots[2].planos[1] / shots[4].planos[1]",
+      "problema": "A posicao da lingueta nunca e estabelecida e colide com a posicao da cola: a fita prende 'the center of its front edge' e, no clipe 4, a lingueta apenas dobra 'at its root while the bonded seam stays shut' (o que exige a lingueta sobre o ponto colado); no clipe 5, 'The lid rises at his grip but not at the bonded edge' exige o oposto. A mesma geometria produz dois resultados incompativeis sem encenacao.",
+      "evidencia": "Clipe 3 estado_out: 'bonded at the center of its front edge to the straight aluminum rim by the amber mounting strip'. Clipe 4: 'The thin tab kinks at its root while the bonded seam stays shut'. Clipe 5: 'pulls the raised tab diagonally up. The lid rises at his grip but not at the bonded edge'. set_historia apenas diz 'a small metal pull tab', sem posicao.",
+      "correcao_sugerida": "Fixar a lingueta fora do ponto colado, em set_historia: 'A small metal pull tab with a projecting end rises from the front-left corner of the lid.' Assim o clipe 4 (lingueta dobra porque a chapa esta presa no centro), o clipe 5 (canto sobe, centro colado segura) e o clipe 6 (torcao no canto leva o meio do aro a encurvar entre os parafusos) ficam coerentes.",
+      "campos_dependentes": [
+        "set_historia",
+        "shots[0].planos[1].texto",
+        "shots[5].planos[1].texto"
+      ]
+    },
+    {
+      "clipe": 6,
+      "severidade": "MEDIO",
+      "campo": "planos",
+      "problema": "Os ultimos 3 segundos concentram cinco acoes distintas (soltar as duas maos, abrir os bracos, erguer o dedo da zeladora, oferecer a regua como bandeja, o pastor receber a nota), comprimindo payoff e assinatura no mesmo intervalo.",
+      "evidencia": "Plano 3 inicia em 00:07.000 e contem: 'JUCA releases both contacts and spreads his arms... The caretaker holds one finger beside the slot... TEO offers the ruler level like a tray; the pastor drops his shoulders and takes the folded receipt'.",
+      "correcao_sugerida": "Antecipar o encurvamento: plano 2 com t '00:02.500' e plano 3 com t '00:05.500', deixando 4,5 s para soltura, apresentacao e entrega.",
+      "campos_dependentes": [
+        "shots[5].planos[1].t",
+        "shots[5].planos[2].t"
+      ]
+    },
+    {
+      "clipe": 3,
+      "severidade": "MEDIO",
+      "campo": "reacao",
+      "problema": "Os dois clientes estao atras da caixa, em quadro largo, e assistem a acao decisiva (aplicar a fita e fechar a tampa sobre ela) sem nenhuma reacao; a unica indicacao e 'The clients hold their hands at opposite heights', repetida do clipe 1 sem variacao.",
+      "evidencia": "Clipe 1 reacao/plano 3: 'The two clients turn their shoulders away from each other'. Clipe 3 plano 3: 'The clients hold their hands at opposite heights'. Nenhum gesto responde ao assentamento da tampa sobre o adesivo.",
+      "correcao_sugerida": "No clipe 3, plano 3: acrescentar 'The caretaker lifts her chin a beat as the lid seats and her raised finger stalls; the pastor's flat palm sinks a finger's width.'",
+      "campos_dependentes": [
+        "shots[2].planos[2].texto",
+        "shots[2].reacao"
+      ]
+    },
+    {
+      "clipe": 1,
+      "severidade": "MEDIO",
+      "campo": "objetos_plantados",
+      "problema": "Inventario incompleto: a espuma compressivel (material que define a escolha errada) e a nota fiscal dobrada (prop da assinatura) nao estao em objetos_plantados; o forro marfim so aparece no estado_out do clipe 3, sem plantio.",
+      "evidencia": "objetos_plantados lista apenas 'hatch lid', 'mounting strip' e 'wooden ruler'. assinatura usa 'a nota fiscal'; clipe 3 estado_out cria 'loose ivory liner' pela primeira vez.",
+      "correcao_sugerida": "Acrescentar entradas: {objeto:'foam gasket', plantado_no_clipe:1, pago_no_clipe:3} e {objeto:'folded receipt', plantado_no_clipe:1, pago_no_clipe:6}; opcionalmente {objeto:'ivory liner', plantado_no_clipe:2, pago_no_clipe:3}.",
+      "campos_dependentes": [
+        "objetos_plantados"
+      ]
+    },
+    {
+      "clipe": 4,
+      "severidade": "BAIXO",
+      "campo": "shots[3].planos[1].texto",
+      "problema": "'shows a finger-high gap with his right' descreve uma fresta que nao existe nesse ponto (tampa fechada, aro reto) e usa a mesma palavra do payoff ('gap'/'fresta'), que so deve aparecer no clipe 6.",
+      "evidencia": "estado_in 4: 'the hatch lid is shut and bonded ... to the straight aluminum rim'; clipe 6: 'leaving a finger-high slot above the pine box'.",
+      "correcao_sugerida": "Trocar por: 'shows a finger-width spacing between his right fingers above the ruler'.",
+      "campos_dependentes": [
+        "shots[3].gag"
+      ]
+    },
+    {
+      "clipe": 6,
+      "severidade": "BAIXO",
+      "campo": "som / overall_soundscape",
+      "problema": "Foley atribuido a um evento nao visivel neste clipe: o rangido da tabua sob o pe plantado, sem nenhum movimento de pe descrito nos planos 1-3.",
+      "evidencia": "som: 'Tabua de pinho range curto sob o pe firme'; overall_soundscape: 'The pine floor creaks briefly under JUCA's planted foot'. Nenhum plano do clipe 6 mostra deslocamento de peso nos pes.",
+      "correcao_sugerida": "Atribuir a fonte visivel: 'the pine shoulder gives a short creak under JUCA's braced left palm'.",
+      "campos_dependentes": [
+        "shots[5].som",
+        "shots[5].overall_soundscape"
+      ]
+    },
+    {
+      "clipe": 0,
+      "severidade": "BAIXO",
+      "campo": "caso_estudo",
+      "problema": "Campo meta com auto-relato de defeitos embutido na especificacao do episodio; nao pertence ao contrato do PROMPT_MESTRE_V6 e nao deve seguir para o pipeline de render.",
+      "evidencia": "'caso_estudo': 'Segundo caso de estudo da V6 ... Defeitos identificados na analise manual: ...'",
+      "correcao_sugerida": "Remover o campo do JSON do episodio (manter apenas em nota de auditoria externa).",
+      "campos_dependentes": []
+    },
+    {
+      "clipe": 1,
+      "severidade": "BAIXO",
+      "campo": "payoff",
+      "problema": "Os payoffs dos clipes 1 e 2 reafirmam encenacao/antecipacao em vez de consequencia, e o da largura medicao nunca se conecta a fita ('da mesma largura' consta so no mecanismo).",
+      "evidencia": "Clipe 1 payoff: 'A tampa aberta separa o antebraco alto da zeladora da palma baixa do pastor'. Clipe 2 payoff: 'a fita pendurada faz a escolha errada parecer pratica'. mecanismo: 'fita dupla face de montagem da mesma largura'.",
+      "correcao_sugerida": "Clipe 2 payoff: 'A fita tem exatamente a largura que TEO acabou de medir, o que faz JUCA tomar a medida como aprovacao do material.'; clipe 1 payoff: 'A palma do pastor deixa um borrao na poeira junto a mancha d'agua, marcando o ponto que ele quer vedado.'",
+      "campos_dependentes": [
+        "shots[0].payoff",
+        "shots[1].payoff"
+      ]
+    }
+  ],
+  "correcoes": [
+    {
+      "clipe": 3,
+      "campo": "shots[2].planos[1].texto",
+      "valor_corrigido": "In a front three-quarter two-shot, TEO levels his right forearm against the ruler while keeping his eyes on the wood. JUCA sweeps the foam gasket aside along the bench with his left hand and lowers the mounting strip onto the middle of the front rim in its place, pressing it down with his right thumb. He rocks his thumb free of the upper face and takes the lid's pull tab with his right hand."
+    },
+    {
+      "clipe": 3,
+      "campo": "shots[2].planos[2].texto",
+      "valor_corrigido": "In an aisle view low enough to keep the seam visible, JUCA lowers the lid by its tab. The underside meets the exposed tape and squeezes it into a continuous amber line between the two metal edges. JUCA lets go and tucks his elbow in. The caretaker lifts her chin a beat as the lid seats and her raised finger stalls; the pastor's flat palm sinks a finger's width."
+    },
+    {
+      "clipe": 0,
+      "campo": "set_historia",
+      "valor_corrigido": "SET: Claymation interior of a rural chapel. A wooden inspection box for the cistern stands at the side of the aisle, its open top framed by a straight aluminum rim fixed to the pine shoulder with corner screws. A hinged aluminum hatch lid with a small metal pull tab rising from its front-left corner closes the box. On a pine bench behind the box lie a wooden ruler, a folded blank receipt, a compressible foam gasket and a lined amber double-face mounting strip. Two clients stand behind the box: a pastor and a caretaker."
+    },
+    {
+      "clipe": 4,
+      "campo": "shots[3].planos[1].texto",
+      "valor_corrigido": "In a front three-quarter medium view, TEO touches the ruler to the fixed pine shoulder with his left hand and shows a finger-width spacing between his right fingers above the ruler. JUCA leans in and curls his hooked right index finger up like a lever. The thin tab kinks at its root while the bonded seam stays shut."
+    },
+    {
+      "clipe": 6,
+      "campo": "shots[5].planos[1].t",
+      "valor_corrigido": "00:02.500"
+    },
+    {
+      "clipe": 6,
+      "campo": "shots[5].planos[2].t",
+      "valor_corrigido": "00:05.500"
+    },
+    {
+      "clipe": 6,
+      "campo": "shots[5].overall_soundscape",
+      "valor_corrigido": "The pine shoulder gives a short creak under JUCA's braced left palm; paper rasps across the wooden ruler; sheet aluminum crackles in two short folds as the rim buckles; the pastor gives one soft sigh as his shoulders drop; folded paper rustles once as he lifts it off the ruler."
+    },
+    {
+      "clipe": 0,
+      "campo": "objetos_plantados",
+      "valor_corrigido": "[{\"objeto\":\"hatch lid\",\"plantado_no_clipe\":1,\"pago_no_clipe\":6},{\"objeto\":\"mounting strip\",\"plantado_no_clipe\":1,\"pago_no_clipe\":3},{\"objeto\":\"wooden ruler\",\"plantado_no_clipe\":1,\"pago_no_clipe\":6},{\"objeto\":\"foam gasket\",\"plantado_no_clipe\":1,\"pago_no_clipe\":3},{\"objeto\":\"folded receipt\",\"plantado_no_clipe\":1,\"pago_no_clipe\":6}]"
+    },
+    {
+      "clipe": 0,
+      "campo": "solucao_errada",
+      "valor_corrigido": "JUCA afasta a espuma compressivel e usa no lugar dela uma fita dupla face de montagem da mesma largura, fechando a tampa sobre a fita."
+    }
+  ],
+  "resumo": "Estrutura valida: 6 clipes de 10 s, numeracao sequencial, 3 planos cronologicos em ingles por clipe, estagios distintos, som e musica instrumental presentes em todos, um unico som bucal nao-verbal (suspiro do pastor no clipe 6), sem dialogo, sem boing/twang, foley com material+evento. Os estados consecutivos sao literalmente identicos (estado_out[n] = estado_in[n+1]) nos seis clipes, sem teletransporte de objeto, e as transformacoes decisivas (fita prensada em linha continua no clipe 3, vinco no clipe 5, encurvamento do aro ao lado dos parafusos no clipe 6) ocorrem com contato e resultado em quadro; a fixacao (parafusos de canto) e mostrada e nao cede. A oposicao pastor x zeladora reaparece nos clipes 4-6 e influencia as tentativas, e o payoff responde as duas exigencias. Nenhuma falha critica. Restam: (1) a espuma compressivel, material correto, e testada e nunca instalada nem retirada em quadro, com a medicao da regua sem uso - a 'troca' de solucao_errada nao esta encenada; (2) a posicao da lingueta nunca e fixada, gerando contradicao entre o clipe 4 (lingueta dobra sobre o ponto colado) e o clipe 5 (tampa sobe no ponto de pega e nao na borda colada); (3) o clipe 6 comprime payoff e assinatura em 3 s; (4) reacao nula dos clientes na acao decisiva; (5) inventario sem espuma e sem nota fiscal. Escalada e monotona em 'objeto' (valida pelo contrato, progressao existe apenas como dano acumulado)."
+}

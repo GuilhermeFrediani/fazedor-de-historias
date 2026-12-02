@@ -41,7 +41,6 @@
       "pago_no_clipe": 6
     }
   ],
-  "caso_estudo": "Segundo caso de estudo da V6 (gerado pela UI em 02/12/2026, antes da PARTE 15). Defeitos identificados na análise manual: espuma nunca instalada (serviço pulado), troca de material sem encenação de percepção, conflito pastor×zeladora abandonado, aro deforma sem fixação demonstrada, espuma/nota fora de objetos_plantados. set_historia/continuidade/callback_object reconstruídos a partir dos planos para completar o caso.",
   "shots": [
     {
       "n": 1,

@@ -133,7 +133,13 @@ def tag_slug(txt, maximo=10):
 
 
 def extrair_json(txt):
-    """Resumo (antes do ```json) + JSON do episódio, tolerando cercas."""
+    """Resumo (antes do ```json) + JSON do episódio, tolerando cercas.
+
+    Fallback raw_decode: alguns modelos (deepseek-v4.1-flash) fecham o objeto
+    raiz e emendam um campo extra com vírgula pendurada ('extra data').
+    Parseamos o PRIMEIRO objeto válido e ignoramos o lixo de cauda — o
+    chamador continua validando as chaves obrigatórias do relatório/episódio.
+    """
     if not txt:
         return None, None
     m = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", txt, re.S)
@@ -149,7 +155,11 @@ def extrair_json(txt):
     try:
         return resumo, json.loads(bruto)
     except Exception:
-        return resumo, None
+        try:
+            obj, _fim = json.JSONDecoder().raw_decode(bruto)
+            return resumo, obj
+        except Exception:
+            return resumo, None
 
 
 def achatado(st, campo):
