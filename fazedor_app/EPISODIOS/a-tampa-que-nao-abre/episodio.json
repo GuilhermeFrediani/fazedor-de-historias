@@ -1,0 +1,245 @@
+{
+  "titulo": "A TAMPA QUE NÃO ABRE",
+  "logline": "Uma vedação que precisava deixar a tampa abrir vira uma colagem tão firme que a abertura acaba aparecendo embaixo do aro.",
+  "canon": "zeca_joca_v1",
+  "setor": "Manutenção de capela rural",
+  "servico": "Vedar contra infiltração a tampa da caixa de inspeção da cisterna, preservando a abertura para manutenção.",
+  "cliente": "O pastor responsável pela capela e a zeladora encarregada da inspeção da cisterna.",
+  "premissa_simples": "A tampa deve fechar rente para vedar e continuar fácil de levantar para inspeção.",
+  "mecanismo": "TÉO confere a largura do assentamento; JUCA escolhe pela aderência. A fita une duas superfícies que precisavam se separar, e cada tentativa de abrir deforma uma parte maior do conjunto.",
+  "solucao_errada": "JUCA troca a espuma compressível por uma fita dupla face de montagem da mesma largura e fecha a tampa sobre a fita.",
+  "escalada": [
+    "objeto"
+  ],
+  "degrau_final": "objeto",
+  "callback_object": "hatch lid",
+  "payoff_visual": "A tampa continua colada ao aro, mas o aro torto deixa uma fresta de um dedo por baixo. Sobre a régua, a nota fiscal chega perfeitamente plana à mão do pastor.",
+  "otimismo_final": "JUCA apresenta de braços abertos a fresta que conseguiu produzir. TÉO entrega a nota com a mesma cerimônia de um serviço impecável.",
+  "set_historia": "SET: Claymation interior of a rural chapel. A wooden inspection box for the cistern stands at the side of the aisle, its open top framed by a straight aluminum rim fixed to the pine shoulder with corner screws. A hinged aluminum hatch lid with a small metal pull tab closes the box. On a pine bench behind the box lie a wooden ruler, a folded blank receipt, a compressible foam gasket and a lined amber double-face mounting strip. Two clients stand behind the box: a pastor and a caretaker.",
+  "continuidade": [
+    "TÉO permanece à esquerda com a régua de madeira e a nota fiscal dobrada, sem escrita.",
+    "JUCA chega à direita e opera a tampa, a lingueta e os materiais de vedação.",
+    "A mesma tampa, lingueta e aro permanecem na caixa; todo o dano acumula no conjunto original.",
+    "O pastor e a zeladora ficam atrás da caixa e não ajudam.",
+    "A fita âmbar de montagem permanece colada entre tampa e aro até o fim."
+  ],
+  "assinatura": "TÉO entrega a nota fiscal ao pastor usando a régua como bandeja; JUCA abre os braços para apresentar a tampa torta.",
+  "objetos_plantados": [
+    {
+      "objeto": "hatch lid",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "mounting strip",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 3
+    },
+    {
+      "objeto": "wooden ruler",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    }
+  ],
+  "caso_estudo": "Segundo caso de estudo da V6 (gerado pela UI em 02/12/2026, antes da PARTE 15). Defeitos identificados na análise manual: espuma nunca instalada (serviço pulado), troca de material sem encenação de percepção, conflito pastor×zeladora abandonado, aro deforma sem fixação demonstrada, espuma/nota fora de objetos_plantados. set_historia/continuidade/callback_object reconstruídos a partir dos planos para completar o caso.",
+  "shots": [
+    {
+      "n": 1,
+      "dur": 10,
+      "estagio": "LIGACAO",
+      "estado_in": "TEO is left and JUCA right at the aisle edge; the pastor and caretaker are behind the box; the hatch lid sits flush on the straight aluminum rim; the wooden ruler, folded blank receipt, foam gasket and lined amber mounting strip lie on the bench.",
+      "estado_out": "TEO is left and JUCA right at the aisle edge; the pastor and caretaker are behind the box; the hatch lid rests open against its rear hinge stop above the straight aluminum rim; the wooden ruler, folded blank receipt, foam gasket and lined amber mounting strip lie on the bench.",
+      "herda_de": "initial setup",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Locked aisle wide with both clients and the bench supplies in view. The pastor sets his right palm flat on the closed hatch lid, slides it toward the old water stain along the seam and lifts his hand."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a medium view across the box, TEO lowers his forearms to seam height on the left as JUCA opens his arms on the right to give the caretaker room. She hooks her right index finger under the pull tab and raises the hatch lid until it meets the rear stop."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Back in the aisle wide, the caretaker releases the tab and keeps her forearm high beside the open lid. The pastor pats the pine shoulder with a flat palm and leaves his forearm low. The two clients turn their shoulders away from each other."
+        }
+      ],
+      "gag": "O pastor demonstra o serviço com a palma baixa; a zeladora demonstra o contrário com um dedo só.",
+      "objeto_gag": "hatch lid",
+      "fisica": "giro em dobradiça",
+      "reacao": "TÉO baixa os antebraços, JUCA abre os braços e os clientes terminam com os ombros virados em direções opostas.",
+      "som": "Palma bate leve no alumínio fechado; pele roça a chapa junto à mancha; dedo raspa sob a lingueta; dobradiça de metal dá um clique curto no batente; palma bate surdo no pinho.",
+      "overall_soundscape": "The aluminum lid taps softly under the pastor's palm; skin brushes the sheet near the stain; a fingertip scrapes lightly under the metal tab; the metal hinge clicks once at its stop; the pine shoulder gives a dull pat under the pastor's palm.",
+      "non_diegetic_music": "Soft upright bass pizzicato alternates a low note and a high note, with a rest between the two demonstrations.",
+      "causa": "A marca de água junto à tampa motiva o pedido de vedação, mas os clientes discordam sobre como a tampa deve ficar.",
+      "efeito": "A zeladora levanta a tampa até o batente traseiro, deixando o aro exposto.",
+      "payoff": "A tampa aberta separa o antebraço alto da zeladora da palma baixa do pastor.",
+      "escala": "objeto"
+    },
+    {
+      "n": 2,
+      "dur": 10,
+      "estagio": "CHEGADA",
+      "estado_in": "TEO is left and JUCA right at the aisle edge; the pastor and caretaker are behind the box; the hatch lid rests open against its rear hinge stop above the straight aluminum rim; the wooden ruler, folded blank receipt, foam gasket and lined amber mounting strip lie on the bench.",
+      "estado_out": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the hatch lid rests open against its rear hinge stop above the straight aluminum rim; TEO holds the wooden ruler in his left hand; JUCA holds the lined amber mounting strip on his right thumb; the folded blank receipt and foam gasket lie on the bench.",
+      "herda_de": "hatch lid",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Locked aisle wide. TEO and JUCA step up to their own sides. TEO draws the wooden ruler off the bench with his left hand. JUCA presses one end of the foam gasket against the bench with his right thumb and lifts his thumb; the foam springs back."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a closer view of both workers, TEO sets the wooden ruler across the front seat of the rim between its corner screws and taps the measured width with his right forefinger. JUCA presses his right thumb onto the exposed amber face of the mounting strip. The strip comes up with his thumb, its ivory backing still attached."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Back in the aisle wide, JUCA turns his right wrist so the amber strip dangles from his thumb above the untouched foam gasket. TEO lifts the ruler clear of the rim and squares his shoulders, still facing the hatch."
+        }
+      ],
+      "gag": "A espuma passa no teste de compressão, mas JUCA prefere a fita que se levanta sozinha com o polegar.",
+      "objeto_gag": "mounting strip",
+      "fisica": "compressão elástica",
+      "reacao": "TÉO endireita os ombros ao fechar a medida; JUCA vira o punho para exibir a fita pendurada.",
+      "som": "Solas raspam brevemente nas tábuas na chegada; régua de madeira raspa no banco ao sair; espuma range baixo sob o polegar; madeira bate leve no aro de alumínio; adesivo dá um estalo pegajoso ao subir.",
+      "overall_soundscape": "Soles scuff the pine boards briefly on approach; the wooden ruler rasps across the bench as it comes off; foam squeaks faintly under JUCA's thumb; wood taps the aluminum rim during the measure; the exposed adhesive gives a soft tack as the strip lifts.",
+      "non_diegetic_music": "Muted marimba plays pairs of short eighth notes, leaving the last beat empty for the sticky lift.",
+      "causa": "Com a tampa aberta (hatch lid), TÉO mede o assento da vedação. JUCA experimenta os dois materiais e toma a aderência como sinal de que a fita veda melhor.",
+      "efeito": "A espuma recupera a forma no banco; a fita de montagem, ainda com o papel protetor, sai presa ao polegar de JUCA.",
+      "payoff": "Enquanto TÉO conclui a medição, a fita pendurada faz a escolha errada parecer prática para JUCA.",
+      "escala": "objeto"
+    },
+    {
+      "n": 3,
+      "dur": 10,
+      "estagio": "PRIMEIRA_FALHA",
+      "estado_in": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the hatch lid rests open against its rear hinge stop above the straight aluminum rim; TEO holds the wooden ruler in his left hand; JUCA holds the lined amber mounting strip on his right thumb; the folded blank receipt and foam gasket lie on the bench.",
+      "estado_out": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the hatch lid is shut and bonded at the center of its front edge to the straight aluminum rim by the amber mounting strip; TEO holds the wooden ruler in his left hand; the folded blank receipt, foam gasket and loose ivory liner lie on the bench.",
+      "herda_de": "lined amber mounting strip",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Locked aisle wide. TEO keeps the ruler in his left hand and lowers his right palm to seam height. JUCA peels the ivory liner off the strip with his left fingers and sets it on the right end of the bench. The strip stays on his right thumb."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a front three-quarter two-shot, TEO levels his right forearm against the ruler while keeping his eyes on the wood. JUCA lowers the mounting strip onto the middle of the front rim and presses it down with his right thumb. He rocks his thumb free of the upper face and takes the lid's pull tab with his right hand."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "In an aisle view low enough to keep the seam visible, JUCA lowers the lid by its tab. The underside meets the exposed tape and squeezes it into a continuous amber line between the two metal edges. JUCA lets go and tucks his elbow in. The clients hold their hands at opposite heights."
+        }
+      ],
+      "gag": "JUCA assenta a tampa tão bem que cola justamente a junção que precisava abrir.",
+      "objeto_gag": "mounting strip",
+      "fisica": "aderência sob pressão",
+      "reacao": "JUCA recolhe o cotovelo com um gesto caprichado; TÉO mantém o antebraço na horizontal sem conferir a aplicação.",
+      "som": "Papel encerado raspa ao descolar; o papel toca seco no banco; fita bate pegajosa no alumínio; dobradiça raspa leve na descida; tampa dá um estalo abafado contra a fita.",
+      "overall_soundscape": "Waxed paper rasps as it peels away; the liner ticks against the pine bench at set-down; adhesive pats tackily against the rim; the metal hinge rasps softly as the lid descends; the aluminum lid seats against the tape with a muffled tack.",
+      "non_diegetic_music": "Quiet bass clarinet plays two clipped notes and drops out just before the lid seats.",
+      "causa": "Com a fita ainda protegida na mão (lined amber mounting strip), JUCA interpreta o gesto de assentar a tampa como sinal para prensá-la sobre o adesivo.",
+      "efeito": "A fita fica prensada e cola o centro da borda dianteira da tampa ao aro.",
+      "payoff": "Para o público, a linha âmbar comprimida revela por que uma tampa aparentemente bem assentada não vai abrir.",
+      "escala": "objeto"
+    },
+    {
+      "n": 4,
+      "dur": 10,
+      "estagio": "JEITINHO",
+      "estado_in": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the hatch lid is shut and bonded at the center of its front edge to the straight aluminum rim by the amber mounting strip; TEO holds the wooden ruler in his left hand; the folded blank receipt, foam gasket and loose ivory liner lie on the bench.",
+      "estado_out": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the amber mounting strip still bonds the hatch lid to the straight aluminum rim at front center and the pull tab is kinked upward; TEO holds the wooden ruler in his left hand; the folded blank receipt, foam gasket and loose ivory liner lie on the bench.",
+      "herda_de": "amber mounting strip",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Locked aisle wide. The caretaker holds up one index finger beside her shoulder. TEO lowers the ruler toward the pine shoulder of the box. JUCA brings his right index finger under the projecting end of the pull tab."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a front three-quarter medium view, TEO touches the ruler to the fixed pine shoulder with his left hand and shows a finger-high gap with his right. JUCA leans in and curls his hooked right index finger up like a lever. The thin tab kinks at its root while the bonded seam stays shut."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Back in the aisle wide, JUCA slips his finger out and rolls his right shoulder back with a small nod. The tab stays tilted. TEO lifts the ruler away and keeps his right fingers spaced; the clients follow his hand."
+        }
+      ],
+      "gag": "Para conseguir uma fresta de um dedo, JUCA faz alavanca com um dedo só. Só a lingueta sobe.",
+      "objeto_gag": "hatch lid",
+      "fisica": "flexão da lingueta",
+      "reacao": "JUCA recua o ombro e dá um aceno satisfeito; TÉO conserva os dedos afastados na medida planejada.",
+      "som": "Madeira bate de leve no pinho ao encostar; dedo raspa sob a lingueta; alumínio estala seco na dobra; régua roça brevemente no pinho ao sair.",
+      "overall_soundscape": "Wood knocks softly against pine when TEO sets the ruler; skin scuffs the underside of the aluminum tab; thin aluminum clicks dryly as it kinks; the ruler rasps faintly against pine as TEO lifts it clear.",
+      "non_diegetic_music": "Soft brushed snare marks two slow beats, with a half-beat rest just before the tab bends.",
+      "causa": "A fita de montagem (amber mounting strip) segura a borda da tampa; a força do dedo de JUCA se concentra na lingueta.",
+      "efeito": "A lingueta fica dobrada para cima; a tampa continua fechada e o aro ainda está reto.",
+      "payoff": "JUCA confirma o gesto com o ombro, embora o único espaço novo esteja sob a lingueta.",
+      "escala": "objeto"
+    },
+    {
+      "n": 5,
+      "dur": 10,
+      "estagio": "ESCALADA",
+      "estado_in": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the amber mounting strip still bonds the hatch lid to the straight aluminum rim at front center and the pull tab is kinked upward; TEO holds the wooden ruler in his left hand; the folded blank receipt, foam gasket and loose ivory liner lie on the bench.",
+      "estado_out": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the hatch lid carries a shallow diagonal crease and its kinked pull tab is in JUCA's right hand; the amber mounting strip still bonds the front edge to the straight aluminum rim at center; JUCA's left palm braces the pine shoulder; the wooden ruler, folded blank receipt, foam gasket and loose ivory liner lie on the bench.",
+      "herda_de": "pull tab",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Locked aisle wide. JUCA plants his left palm on the solid pine shoulder, takes the raised tab with his right hand and slides his right foot back along the boards. TEO moves his left forearm over the bench with the ruler still in his hand."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "From a closer front angle, TEO sets the wooden ruler flat on the bench beside the folded receipt. JUCA leans to his right and pulls the raised tab diagonally up. The lid rises at his grip but not at the bonded edge, so a shallow crease travels across the aluminum sheet. The rim stays level between its screws."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Back in the aisle wide, JUCA bends his right knee under the load without moving either hand. TEO tucks both elbows against his ribs. Behind the box, the caretaker keeps one finger raised while the pastor keeps his forearm low."
+        }
+      ],
+      "gag": "A lingueta torta vira uma pega melhor para entortar a tampa inteira.",
+      "objeto_gag": "hatch lid",
+      "fisica": "flambagem em diagonal",
+      "reacao": "JUCA dobra o joelho direito para firmar a tração; TÉO recolhe os cotovelos como quem já terminou a sua parte.",
+      "som": "Palma bate surdo no pinho ao apoiar; sola raspa na tábua ao recuar; régua de madeira bate leve no banco; alumínio crepita na formação do vinco; fita range baixo sob tração.",
+      "overall_soundscape": "A palm pats the pine shoulder with a short dull knock; a sole rasps over a pine board as JUCA sets his foot; the wooden ruler clacks gently on the bench; aluminum crinkles dryly as the crease travels; the bonded tape creaks faintly under the held load.",
+      "non_diegetic_music": "Pizzicato cello repeats a soft offbeat figure. The last note falls away while JUCA holds the pull.",
+      "causa": "A lingueta levantada (pull tab) dá pega para JUCA puxar na diagonal, mas a fita ainda prende o centro da borda.",
+      "efeito": "A chapa da tampa ganha um vinco diagonal; o aro permanece reto e JUCA mantém a tração.",
+      "payoff": "O puxão sobe onde JUCA segura, mas a linha que deveria abrir não se separa.",
+      "escala": "objeto"
+    },
+    {
+      "n": 6,
+      "dur": 10,
+      "estagio": "CLIMAX",
+      "estado_in": "TEO is left and JUCA right beside the box; the pastor and caretaker are behind it; the hatch lid carries a shallow diagonal crease and its kinked pull tab is in JUCA's right hand; the amber mounting strip still bonds the front edge to the straight aluminum rim at center; JUCA's left palm braces the pine shoulder; the wooden ruler, folded blank receipt, foam gasket and loose ivory liner lie on the bench.",
+      "estado_out": "TEO is left with the wooden ruler in his left hand and JUCA right with both hands clear; the pastor holds the folded blank receipt in his left hand behind the box beside the caretaker; the hatch lid, pull tab and aluminum rim remain bent around a finger-high gap between the rim and the pine box; the amber mounting strip still bonds lid to rim; the foam gasket and loose ivory liner remain on the bench.",
+      "herda_de": "amber mounting strip",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Locked aisle wide. JUCA presses his left palm into the pine shoulder and raises his right elbow without changing his grip. TEO slides the folded receipt onto the wooden ruler with his right fingertips and takes one end of the ruler with his left hand."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a front three-quarter two-shot, TEO holds the ruler steady and squares the receipt with two right fingertips. JUCA rolls his right wrist outward against the raised tab. The lid twists and the amber bond carries the middle of the rim up with it. The rim buckles beside both fixed screws, leaving a finger-high slot above the pine box."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Back in the aisle wide, JUCA releases both contacts and spreads his arms. The metal stays crooked. The caretaker holds one finger beside the slot without touching it. TEO offers the ruler level like a tray; the pastor drops his shoulders and takes the folded receipt with his left hand."
+        }
+      ],
+      "gag": "A fresta de um dedo aparece debaixo do aro, e a régua só consegue deixar a nota fiscal rente.",
+      "objeto_gag": "wooden ruler",
+      "fisica": "torção plástica do aro",
+      "reacao": "JUCA abre os braços diante do conjunto torto; a zeladora ergue um dedo junto à fresta; o pastor deixa os ombros caírem ao receber a nota.",
+      "som": "Tábua de pinho range curto sob o pé firme; papel raspa na régua de madeira; alumínio estala em duas dobras rápidas; pastor solta um suspiro baixo ao baixar os ombros; papel dobrado farfalha ao sair da régua.",
+      "overall_soundscape": "The pine floor creaks briefly under JUCA's planted foot; paper rasps across the wooden ruler; sheet aluminum crackles in two short folds as the rim buckles; the pastor gives one soft sigh as his shoulders drop; folded paper rustles once as he lifts it off the ruler.",
+      "non_diegetic_music": "Low marimba repeats the opening two-note pattern, then pauses for the buckle. A single soft piano chord lands on the handoff.",
+      "causa": "A fita ainda aderida (amber mounting strip) transmite a torção da tampa ao trecho fino do aro entre os dois parafusos.",
+      "efeito": "Lingueta, tampa e aro permanecem tortos após JUCA soltar. A fresta fica entre o aro e a caixa; o pastor recebe a nota dobrada.",
+      "payoff": "A zeladora encontra a abertura que pediu no lugar errado, enquanto o pastor recebe a única peça apresentada rente: a nota sobre a régua.",
+      "escala": "objeto"
+    }
+  ]
+}
