@@ -113,9 +113,33 @@ resultado e responda:
 - O objeto tem apoio e peso? A peça atravessa outra, dobra no ar ou muda de forma
   sem contato?
 Marque CRÍTICO quando a transformação é declarada mas não demonstrável em quadro.
-Marque ALTO quando o contato é omitido, a transformação é descontínua ou a mão troca
-sem transferência. Transformação fora de quadro é dano invisível mesmo que o efeito
-esteja correto.
+Marque ALTO quando o contato é omitido, a transformação é descontínua, a mão troca
+sem transferência, ou a FIXAÇÃO que cede não foi mostrada antes de ceder
+(PARTE 15, §56-59 do PROMPT_MESTRE_V6). Transformação fora de quadro é dano
+invisível mesmo que o efeito esteja correto.
+
+
+ETAPA I — INTEGRIDADE NARRATIVA (PARTE 15 do PROMPT_MESTRE_V6)
+Quatro checagens de lógica do serviço — cada uma com evidência em clipe/planos:
+
+1. INTEGRIDADE DA TAREFA (§56): a cadeia serviço pedido → solução adequada
+   COMEÇANDO a ser executada → escolha errada que a substitui → consequência
+   está toda em quadro? Se um material/ferramenta correto é exibido mas nunca
+   é preparado/instalado (fica no banco, some da execução), marcar MÉDIO no
+   mínimo — o serviço não foi executado nem errado: foi pulado.
+2. CONTROLE DE PERCEPÇÃO (§57): quando alguém deixa de ver uma ação decisiva,
+   os planos demonstram o porquê (tarefa concreta em primeiro plano, erro fora
+   do ângulo dele)? "Sem que ninguém perceba" declarado sem encenação é ALTO —
+   o público vê a fórmula, não a cena.
+3. CONTINUIDADE FUNCIONAL DOS OBJETOS (§58): objetos essenciais ao serviço
+   estão em objetos_plantados (mesmo sem ser objeto_gag)? Um objeto apresentado
+   como parte da solução que desaparece da execução sem momento mostrado é
+   MÉDIO; inventário com props de assinatura faltando é MÉDIO.
+4. CONSEQUÊNCIA DO CONFLITO INICIAL (§59): a oposição dos clientes reaparece
+   em algum clipe do meio e INFLUENCIA o erro? O payoff responde as duas
+   exigências? Conflito apresentado no clipe 1 e abandonado é ALTO.
+
+Marque a severidade por impacto no espectador, não por tamanho do texto.
 
 ## 5. SISTEMA DE NOTAS
 
@@ -133,12 +157,18 @@ Faixas: 9,0–10 excelente · 8,0–8,9 aprovado · 7,0–7,9 precisa melhorias 
 
 CRÍTICO — causa inexistente, objeto teleportado, estado incompatível, efeito
 fisicamente impossível, transformação declarada sem contato/transformação visível,
+serviço pedido nunca executado nem errado (a cadeia inteira é pulada),
 JSON incompatível, campo obrigatório ausente.
 ALTO — gag sem payoff, consequência que desaparece, escalada sem dependência,
 personagem fora de sua função, objeto de gag sem plantio, contato omitido,
-transformação descontínua, troca de mão sem transferência.
+transformação descontínua, troca de mão sem transferência, fixação que cede sem
+ser mostrada, troca de material decisiva fora de quadro, percepção "sem que
+ninguém perceba" declarada sem encenação, conflito inicial dos clientes
+apresentado e abandonado.
 MÉDIO — ritmo irregular, reação pouco expressiva, repetição previsível, preparação
-excessiva, foley sem fonte material, som bucal em excesso.
+excessiva, foley sem fonte material, som bucal em excesso, material/ferramenta
+correta exibida mas nunca preparada, objeto essencial fora do inventário
+(objetos_plantados), prop de assinatura faltando na lista.
 BAIXO — refinamento de enquadramento, clareza textual, ajuste de intensidade sonora.
 
 ## 7. CORREÇÃO LOCALIZADA
@@ -229,7 +259,7 @@ def mensagem_usuario(episodio, state_ledger=None):
     """Monta o user message do auditor. O ledger é opcional (pode vir do episódio)."""
     corpo = (
         "AUDITE O EPISÓDIO ABAIXO. Trate-o como proposta não aprovada.\n"
-        "Use a ETAPA A→H, o veredito por camada, atribua notas e devolva UM único "
+        "Use a ETAPA A→I, o veredito por camada, atribua notas e devolva UM único "
         "bloco ```json no formato do AUDITOR_V6. Não reescreva o episódio.\n\n"
         "=== EPISÓDIO (JSON) ===\n" + __import__("json").dumps(
             episodio, ensure_ascii=False, indent=2) + "\n"

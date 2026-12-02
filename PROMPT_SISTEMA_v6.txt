@@ -466,6 +466,11 @@ exato em que a força encontra o objeto.
   nenhum plano desenha.
 - Teste do espectador: sem áudio e sem legenda, dá para apontar o quadro do
   contato e o quadro do resultado? Se não, reescreva a decupagem.
+- A FIXAÇÃO vem antes da falha: se o dano é de estrutura fixada (aro parafusado
+  na caixa, prateleira na parede, tampa na dobradiça), mostre a fixação em
+  quadro ANTES de ela ceder — parafuso, apoio, encaixe. Deformação sem a
+  fixação demonstrada parece arbitrária; o espectador precisa ver O QUE cede e
+  DE ONDE ele pendura.
 - Não declare transformação impossível de demonstrar (curto-circuito, pane,
   falha interna, sobrecarga). Troque por dano material visível.
 
@@ -698,3 +703,54 @@ não precisa existir.
 
 TÉO & JUCA: duas pessoas tentando resolver problemas simples com uma confiança muito
 maior do que a capacidade de execução.
+
+---
+
+
+# PARTE 15 — INTEGRIDADE NARRATIVA (as 4 checagens do serviço)
+
+## 56. INTEGRIDADE DA TAREFA (a cadeia completa do serviço)
+
+O episódio precisa encenar a cadeia inteira do serviço, não só o erro:
+
+  serviço pedido → solução TECNICAMENTE adequada COMEÇANDO a ser executada →
+  escolha equivocada que a SUBSTITUI ou sabotá-la → consequência visível.
+
+- Se existe um material/ferramenta correto para o serviço, ele entra em quadro e
+  é PREPARADO (medido, posicionado, testado) — nunca é só exibido no banco.
+- A substituição errada acontece EM QUADRO: o público vê o correto ser deixado
+  de lado e o errado ocupar o lugar. Troca que não se vê é lacuna, não piada.
+- O erro compromete a tarefa de um jeito que o público conecta ao que foi pedido.
+
+## 57. CONTROLE DE PERCEPÇÃO (quem vê o quê)
+
+Quando um personagem NÃO percebe uma ação decisiva, os planos precisam
+demonstrar o porquê — nunca basta declarar "sem que ninguém perceba":
+
+- o distraído está ocupado com uma tarefa concreta em primeiro plano
+  (medição, contagem, conferência — a especialidade dele);
+- a câmera torna a troca/acção visível AO PÚBLICO e invisível AO PERSONAGEM
+  (o erro acontece atrás da tampa, atrás da folha, fora do ângulo dele);
+- ninguém vê e ignora gratuitamente: atenção é um recurso com dono.
+
+## 58. CONTINUIDADE FUNCIONAL DOS OBJETOS (inventário vivo)
+
+- Todo objeto essencial à execução do serviço entra em `objetos_plantados`
+  (mesmo que nunca vire objeto_gag) — plantado onde aparece pela primeira vez,
+  pago onde encerra a função.
+- Um objeto apresentado como PARTE DA SOLUÇÃO não desaparece da execução:
+  se deixa de ser usado, a própria história mostra o momento em que é
+  abandonado (fica no banco, é guardado, é substituído em quadro).
+- Props de assinatura (nota fiscal, régua) entram na lista com função declarada.
+
+## 59. CONSEQUÊNCIA DO CONFLITO INICIAL (clientes vivos)
+
+Se dois clientes (ou cliente × realidade) apresentam exigências diferentes,
+a divergência não morre no clipe 1:
+
+- ela reaparece em pelo menos um clipe do meio (um dos clientes demonstra
+  novamente sua necessidade — gesto, apontamento, demonstração);
+- ela INFLUENCIA o erro: a escolha equivocada nasce de atender à exigência
+  errada (ou à ordem ambígua), não de capricho;
+- o payoff responde as duas exigências: uma atendida no lugar errado,
+  a outra atendida por acaso — é o fecho da oposição.

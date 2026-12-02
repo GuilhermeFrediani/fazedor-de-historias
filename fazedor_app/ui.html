@@ -779,9 +779,9 @@ function renderEp(resumo){
   }).join("");
   Array.from($("tl").children).forEach((el,i)=>{ el.onclick=()=>document.getElementById("card_"+(i+1))?.scrollIntoView({behavior:"smooth"}); });
   if(v6){
-    const sem = ep.shots.filter(s=>!String(s.non_diegetic_music||"").trim()||
-      String(s.non_diegetic_music||"").trim().toUpperCase()==="N/A").length;
-    $("epStats").innerHTML = esc(`${ep.shots.length} clipes · ${tot}s (V6, 3 camadas) · estados emendados · música N/A ${sem}/${ep.shots.length} · TÉO mede · JUCA executa`);
+    const ok = ep.shots.filter(s=>String(s.non_diegetic_music||"").trim()&&
+      String(s.non_diegetic_music||"").trim().toUpperCase()!=="N/A").length;
+    $("epStats").innerHTML = esc(`${ep.shots.length} clipes · ${tot}s (V6, 3 camadas) · estados emendados · música instrumental ${ok}/${ep.shots.length} · TÉO mede · JUCA executa`);
   } else if(dos){
     $("epStats").innerHTML = esc(`${ep.shots.length} clipes · ${tot}s (dossiê v1.0) · TÉO ⟂esquerda mede · JUCA ⟂direita executa · est. geração ~${(tot*80/3600).toFixed(1)} h`);
   } else {

@@ -41,10 +41,25 @@ def main():
     check("PROMPT_SISTEMA_v6.txt byte-igual ao módulo", txt == mod,
           "%d chars" % len(regras_v6.PROMPT_MESTRE_V6))
     check("instrucoes_dossie() == V6", app.instrucoes_dossie() == regras_v6.PROMPT_MESTRE_V6)
-    check("V6 contém 14 partes", all(("PARTE %d" % i) in regras_v6.PROMPT_MESTRE_V6
-                                    for i in range(1, 15)))
+    check("V6 contém 15 partes", all(("PARTE %d" % i) in regras_v6.PROMPT_MESTRE_V6
+                                    for i in range(1, 16)))
+    # PARTE 15 — integridade narrativa (4 checagens)
+    v6 = regras_v6.PROMPT_MESTRE_V6
+    check("V6 §56 integridade da tarefa", "INTEGRIDADE DA TAREFA" in v6
+          and "só exibido no banco" in v6)
+    check("V6 §57 controle de percepção", "CONTROLE DE PERCEPÇÃO" in v6
+          and "sem que ninguém perceba" in v6)
+    check("V6 §58 continuidade funcional", "CONTINUIDADE FUNCIONAL DOS OBJETOS" in v6
+          and "objetos_plantados" in v6)
+    check("V6 §59 consequência do conflito", "CONSEQUÊNCIA DO CONFLITO INICIAL" in v6
+          and "reaparece em pelo menos um clipe do meio" in v6)
+    check("V6 §37 fixação antes de ceder", "A FIXAÇÃO vem antes da falha" in v6)
     check("AUDITOR_V6 carregado", len(auditor_v6.PROMPT_AUDITOR_V6) > 6000,
           "%d chars" % len(auditor_v6.PROMPT_AUDITOR_V6))
+    check("auditor ETAPA I", "ETAPA I — INTEGRIDADE NARRATIVA" in auditor_v6.PROMPT_AUDITOR_V6
+          and "INTEGRIDADE DA TAREFA (§56)" in auditor_v6.PROMPT_AUDITOR_V6
+          and "CONSEQUÊNCIA DO CONFLITO INICIAL (§59)" in auditor_v6.PROMPT_AUDITOR_V6)
+    check("auditor A→I", "ETAPA A→I" in auditor_v6.mensagem_usuario({}, None))
 
     # 2. Contrato do render / áudio
     s = {"n": 1, "planos": [{"t": "00:00.000", "texto": "TEO lifts a wooden panel."},
