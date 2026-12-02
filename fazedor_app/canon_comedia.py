@@ -15,7 +15,11 @@ recebe só ação/estado/câmera/som; as listas de negativos valem para as
 INSTRUÇÕES (aqui), nunca para o SET ou o action que vão ao render.
 """
 
-VERSAO = "zeca_joca_v1"
+# 02/12/2026: a versão do canon passa a se chamar pelo nome da dupla que a
+# encarna (zeca_joca_v1 confundia auditor e humano — Zeca/Joca são os
+# antepassados do canon, não os personagens do episódio).
+VERSAO = "teo_juca_v1"
+VERSOES_LEGADO = ("zeca_joca_v1",)
 MARCA = "CÉREBRO DE COMÉDIA TÉO & JUCA"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -247,13 +251,13 @@ ARCO E PAYOFF (consciência de começo, meio e fim)
 # 3. O SCHEMA NOVO (campos que materializam o cérebro no JSON)
 # ─────────────────────────────────────────────────────────────────────────────
 SCHEMA = r"""
-=== CAMPOS NOVOS DO EPISÓDIO (canon zeca_joca_v1) ===
+=== CAMPOS NOVOS DO EPISÓDIO (canon teo_juca_v1) ===
 Além de todos os campos v4 (titulo, logline, setor, servico, cliente, mecanismo,
 degrau_final, objetos_plantados, callback_object, set_historia, continuidade, assinatura,
 shots com planos/gag/objeto_gag/fisica/reacao/som/overall_soundscape/non_diegetic_music),
 o JSON declara o arco de comédia:
 
-  "canon": "zeca_joca_v1",
+  "canon": "teo_juca_v1",
   "premissa_simples": "a tarefa banal em 1 linha (o que eles querem fazer)",
   "solucao_errada":  "a solução plausível para eles e errada para o público",
   "escalada":        ["objeto", "parede", "piso", "teto"],
@@ -324,7 +328,7 @@ BLOCO_MESTRE = "\n\n".join([
 BLOCO_COMPLETO = BLOCO_MESTRE
 
 BLOCO_CURTO = r"""
-=== CÉREBRO DE COMÉDIA TÉO & JUCA (canon zeca_joca_v1) ===
+=== CÉREBRO DE COMÉDIA TÉO & JUCA (canon teo_juca_v1) ===
 Referência: Zeca e Joca / Pat & Mat (1976) — dois vizinhos faz-tudo, claymation muda, humor
 slapstick de incompetência criativa. Tarefa banal -> solução errada plausível -> consequência
 visual -> gambiarra pior -> escalada -> clímax absurdo -> orgulho + aperto de mãos. O público
@@ -337,7 +341,7 @@ música instrumental discreta (non_diegetic_music nunca N/A) + som bucal não-ve
 dano só material; o último clipe fecha com o callback e o payoff_visual.
 Originalidade: inspire a mecânica, não copie personagens/cenas; TÉO & JUCA são originais.
 Sem sorte: toda solução tem custo visual. Aparência/roupa/cor vêm da âncora; o roteirista não reescreve.
-JSON: canon=zeca_joca_v1, premissa_simples, solucao_errada, escalada[], payoff_visual,
+JSON: canon=teo_juca_v1, premissa_simples, solucao_errada, escalada[], payoff_visual,
 otimismo_final; por clipe: causa, efeito, payoff, escala (objeto|parede|piso|teto).
 """
 

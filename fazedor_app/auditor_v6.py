@@ -46,7 +46,7 @@ O episódio tem que obedecer ao mesmo contrato do PROMPT_MESTRE_V6:
 
 - episódio: titulo, logline, setor, servico, cliente, mecanismo, degrau_final,
   callback_object, assinatura (com "nota fiscal"), set_historia, continuidade,
-  objetos_plantados (3 no formato de 30 clipes), canon = "zeca_joca_v1",
+  objetos_plantados (3 no formato de 30 clipes), canon = "teo_juca_v1",
   premissa_simples, solucao_errada, payoff_visual, otimismo_final, escalada.
 - `escalada` usa só objeto|parede|piso|teto, em ordem nunca decrescente.
 - por clipe: n, dur (10), estagio, estado_in, estado_out, herda_de (do clipe 2),
@@ -112,6 +112,9 @@ resultado e responda:
   sem transferência visível?
 - O objeto tem apoio e peso? A peça atravessa outra, dobra no ar ou muda de forma
   sem contato?
+- Em queda/TOMBAMENTO: o deslize da base na superfície inclinada, o PIVÔ (qual
+  borda encontra o apoio) e a rotação estão em quadro? Tombamento sem pivô
+  visível é ALTO — a peça "aparece tombada" e o público vê bug, não física.
 Marque CRÍTICO quando a transformação é declarada mas não demonstrável em quadro.
 Marque ALTO quando o contato é omitido, a transformação é descontínua, a mão troca
 sem transferência, ou a FIXAÇÃO que cede não foi mostrada antes de ceder
@@ -134,10 +137,15 @@ Quatro checagens de lógica do serviço — cada uma com evidência em clipe/pla
 3. CONTINUIDADE FUNCIONAL DOS OBJETOS (§58): objetos essenciais ao serviço
    estão em objetos_plantados (mesmo sem ser objeto_gag)? Um objeto apresentado
    como parte da solução que desaparece da execução sem momento mostrado é
-   MÉDIO; inventário com props de assinatura faltando é MÉDIO.
+   MÉDIO; inventário com props de assinatura faltando é MÉDIO. MATERIAIS E
+   CONTEÚDOS que mudam peso/volume (água acumulada, areia) também contam:
+   conteúdo que deforma sem estar no inventário é MÉDIO.
 4. CONSEQUÊNCIA DO CONFLITO INICIAL (§59): a oposição dos clientes reaparece
    em algum clipe do meio e INFLUENCIA o erro? O payoff responde as duas
    exigências? Conflito apresentado no clipe 1 e abandonado é ALTO.
+5. CONTROLES E NÍVEIS (§41): registro/válvula/interruptor repete transição já
+   executada (reabrir o que já está aberto)? MÉDIO. Conteúdo acumulável
+   diminui sem evento que retire (água "quase cheia" volta a "meio")? MÉDIO.
 
 Marque a severidade por impacto no espectador, não por tamanho do texto.
 

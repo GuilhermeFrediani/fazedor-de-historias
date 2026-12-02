@@ -74,7 +74,7 @@ def episodio_base():
         "continuidade": ["TEO a esquerda", "JUCA a direita"],
         "assinatura": "nota fiscal entregue ao cliente mudo",
         "objetos_plantados": [{"objeto": "balde", "plantado_no_clipe": 1, "pago_no_clipe": 3}],
-        "canon": "zeca_joca_v1", "premissa_simples": "trocar o balde",
+        "canon": "teo_juca_v1", "premissa_simples": "trocar o balde",
         "solucao_errada": "medir o balde errado", "escalada": ["parede"],
         "payoff_visual": "o balde vaza e o corredor alaga", "otimismo_final": "aperto de maos",
         "shots": [

@@ -580,13 +580,18 @@ def validar_montagem(ep):
     #    Legado (sem 'canon') recebe só aviso; o prompt v5 exige o canon em toda
     #    geração nova. Com o canon declarado, os campos são CONTRATO (erro).
     canon = str(ep.get("canon", "")).strip().lower()
-    versao_ok = bool(canon_comedia) and canon == canon_comedia.VERSAO
+    # teo_juca_v1 é a versão corrente; zeca_joca_v1 é legado (episódios antigos
+    # já aprovados continuam válidos).
+    versao_ok = bool(canon_comedia) and canon in ((canon_comedia.VERSAO,)
+                                                  + getattr(canon_comedia, "VERSOES_LEGADO", ()))
     if not canon:
-        avisos.append("CANON: episódio sem 'canon: zeca_joca_v1' — o prompt v5 exige o "
+        avisos.append("CANON: episódio sem 'canon: %s' — o prompt v5 exige o "
                       "cérebro de comédia declarado (premissa_simples, solucao_errada, "
-                      "escalada, payoff_visual, otimismo_final).")
+                      "escalada, payoff_visual, otimismo_final)."
+                      % (canon_comedia.VERSAO if canon_comedia else "teo_juca_v1"))
     elif not versao_ok:
-        erros.append("CANON: versão '%s' desconhecida — use canon: zeca_joca_v1." % canon)
+        erros.append("CANON: versão '%s' desconhecida — use canon: %s."
+                     % (canon, canon_comedia.VERSAO if canon_comedia else "teo_juca_v1"))
     else:
         for campo in ("premissa_simples", "solucao_errada", "payoff_visual",
                       "otimismo_final"):

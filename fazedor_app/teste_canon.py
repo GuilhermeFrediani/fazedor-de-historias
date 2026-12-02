@@ -30,7 +30,7 @@ def check(cond, msg):
 
 
 # ── 1 · o canon existe e está no prompt mestre ──────────────────────────────
-check(canon_comedia.VERSAO == "zeca_joca_v1", "versão do canon = zeca_joca_v1")
+check(canon_comedia.VERSAO == "teo_juca_v1", "versão do canon = teo_juca_v1")
 bloco = canon_comedia.BLOCO_MESTRE
 check("ZECA E JOCA" in bloco, "bloco cita Zeca e Joca / Pat & Mat")
 check("INCONGRU" in bloco and "ESCALADA" in bloco, "bloco traz a mecânica do riso")
@@ -39,8 +39,7 @@ check("REGISTRO DE OBJETOS" in bloco, "bloco traz o contrato anti-teleporte")
 check("ORIGINALIDADE" in bloco, "bloco traz a cláusula de originalidade")
 check("FICHA VISUAL IMUTÁVEL" in bloco, "bloco fixa a ficha visual nas âncoras")
 check("NADA SE RESOLVE POR SORTE" in bloco, "bloco proíbe solução por sorte")
-check("canon\": \"zeca_joca_v1" in bloco or "zeca_joca_v1" in bloco,
-      "bloco declara o schema canon")
+check(canon_comedia.VERSAO in bloco, "bloco declara o schema canon")
 check(canon_comedia.MARCA in regras_v4.PROMPT_MESTRE_V5,
       "PROMPT_MESTRE_V5 contém o cérebro")
 check(len(regras_v4.PROMPT_MESTRE_V5) > len(regras_v4.PROMPT_MESTRE_V4),

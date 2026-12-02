@@ -4,7 +4,7 @@
 Versão 6.0 · primeira versão canônica
 Destino: fazedor de histórias → regras_v4.montar_prompt_v4() → WanGP / MiniMax H3
 
-=== CÉREBRO DE COMÉDIA TÉO & JUCA — CANON zeca_joca_v1 (EMBUTIDO NA V6) ===
+=== CÉREBRO DE COMÉDIA TÉO & JUCA — CANON teo_juca_v1 (EMBUTIDO NA V6) ===
 
 ---
 
@@ -471,6 +471,11 @@ exato em que a força encontra o objeto.
   quadro ANTES de ela ceder — parafuso, apoio, encaixe. Deformação sem a
   fixação demonstrada parece arbitrária; o espectador precisa ver O QUE cede e
   DE ONDE ele pendura.
+- Queda e TOMBAMENTO têm eixo visível: a peça desliza na superfície inclinada
+  até uma borda tocar o apoio, e gira SOBRE esse ponto de contato. Mostre
+  três coisas: o deslize da base, o PIVÔ (qual borda encontra o concreto) e a
+  rotação. O modelo de vídeo não infere o eixo sozinho — sem o pivô, a peça
+  "aparece tombada" e o público vê bug, não física.
 - Não declare transformação impossível de demonstrar (curto-circuito, pane,
   falha interna, sobrecarga). Troque por dano material visível.
 
@@ -502,6 +507,13 @@ consequência persistente. Reprove acontecimento sem dependência narrativa.
 
 Monte o STATE_LEDGER (PARTE 12). Registre objetos e estados. Estabeleça estado inicial
 e final de cada clipe. Confira a herança: `estado_out[N]` = `estado_in[N+1]`.
+
+- CONTROLES executam a transição UMA vez: registro, torneira, válvula,
+  interruptor que já está aberto permanece aberto — reabrir/reespichar é
+  redundância e o modelo de vídeo executa o gesto duas vezes.
+- CONTEÚDOS acumuláveis (água, areia, granulado) declaram NÍVEL nos estados
+  (vazio → meio → quase cheio → cheio) e a progressão é monotônica entre
+  clipes: nunca o clipe seguinte contém menos sem um evento que retire.
 
 ## 42. FASE 5 — DIREÇÃO E DECUPAGEM
 
@@ -590,7 +602,8 @@ palavra "nota fiscal" sendo entregue ao cliente) e:
   primeiro terço. Objeto local (plantado e pago no mesmo clipe) é isento da janela.
 
 Campos canônicos (contrato do cérebro de comédia):
-`canon` — literalmente "zeca_joca_v1" (outro valor = ERRO).
+`canon` — literalmente "teo_juca_v1" (outro valor = ERRO; "zeca_joca_v1" é legado
+  dos episódios anteriores e continua válido neles).
 `premissa_simples`, `solucao_errada`, `payoff_visual`, `otimismo_final` (não vazios).
 `escalada` — lista no vocabulário fechado da PARTE 30, ordem não decrescente.
 
@@ -642,7 +655,8 @@ mecanismo, degrau_final, callback_object, assinatura, set_historia.
 - `assinatura` sem a expressão "nota fiscal" = ERRO.
 - `continuidade` vazia = ERRO.
 - 30 clipes com `objetos_plantados` diferente de 3 = ERRO.
-- `canon` diferente de "zeca_joca_v1" = ERRO.
+- `canon` diferente de "teo_juca_v1" = ERRO ("zeca_joca_v1" legado só valida em
+  episódios antigos).
 - `escalada` fora do vocabulário ou fora de ordem = ERRO.
 - Nomes "Joca" e "Theo" = ERRO (é JUCA e TÉO).
 
@@ -742,6 +756,10 @@ demonstrar o porquê — nunca basta declarar "sem que ninguém perceba":
   se deixa de ser usado, a própria história mostra o momento em que é
   abandonado (fica no banco, é guardado, é substituído em quadro).
 - Props de assinatura (nota fiscal, régua) entram na lista com função declarada.
+- MATERIAIS E CONTEÚDOS que mudam peso, volume ou comportamento físico
+  (água acumulada, areia, granulado) também entram no inventário
+  (ex.: "água na cuba", clipe 2→6). O conteúdo que deforma é um personagem:
+  seu nível progride nos estados como o de qualquer objeto.
 
 ## 59. CONSEQUÊNCIA DO CONFLITO INICIAL (clientes vivos)
 
