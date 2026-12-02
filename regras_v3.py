@@ -278,7 +278,11 @@ FISICA_IMPOSSIVEL = (
     (r"\b(teleport|appears? in (his|her) hand|now in (his|her) hand|materiali[sz]e)",
      "objeto teleportando"),
     (r"\b(circles the (post|bollard)|orbits? the|gyrat\w+)", "objeto orbitando (o modelo perde)"),
-    (r"\b(trough|gutter|raft|balsa|floats? along|navigat\w+)", "objeto navegando como balsa"),
+    # 02/12/2026: trough (cocho) e gutter (calha) saíram — são OBJETOS legítimos
+    # de serviço (bebedouro, calha de chuva) e geravam falso positivo na rodada
+    # rural. A regra pega a AÇÃO de navegar, não o substantivo.
+    (r"\b(raft|balsa)\b|\bnavigat\w+|\b(floats?|sails?|drifts?|glides?)\s+(along|across|down|over)\b",
+     "objeto navegando como balsa"),
     (r"\b(spins? (like|as) a coin|pi[ãa]o de a[cç]o)", "peça girando como pião"),
     (r"\b(1[\.,]2[- ]second silence|1[\.,]2 s de sil[eê]ncio)", "silêncio como instrução de imagem"),
     (r"\b(becomes? (a )?(desk|table|ramp|barrier|bridge))\b", "objeto virando outro objeto"),
