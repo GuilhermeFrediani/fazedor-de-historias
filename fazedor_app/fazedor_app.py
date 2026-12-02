@@ -934,11 +934,14 @@ GEMINI_PENSAMENTO = {"minimo": "minimal", "baixo": "low", "medio": "medium", "al
 
 # ── AgentRouter (proxy OpenAI-compatível, /v1/responses) ──
 AR_BASE = "https://agentrouter.org/v1"
-AR_MODELOS = ["gpt-6.2-astra", "gpt-6.2-sol"]
-# Sequência de orçamentos por modelo (canais aceitam tetos diferentes; o astra
-# costuma abortar o stream no meio com orçamentos grandes — response.failed).
-AR_ORCAMENTOS = {"gpt-6.2-astra": (64000, 48000, 32000, 24000),
-                 "gpt-6.2-sol": (96000, 64000, 48000)}
+# 2026-12-02: gpt-6.2-astra saiu do catálogo do AgentRouter (/v1/models só tem
+# gpt-6.2-sol e deepseek-v4.1-flash). Novo par de agentes independentes:
+# CRIADOR = gpt-6.2-sol (system PROMPT_MESTRE_V6) | AUDITOR = deepseek-v4.1-flash
+# (system AUDITOR_V6). Famílias diferentes — ninguém valida o próprio trabalho.
+AR_MODELOS = ["gpt-6.2-sol", "deepseek-v4.1-flash"]
+# Sequência de orçamentos por modelo (canais aceitam tetos diferentes).
+AR_ORCAMENTOS = {"gpt-6.2-sol": (96000, 64000, 48000),
+                 "deepseek-v4.1-flash": (64000, 48000, 32000)}
 # O WAF do painel só libera clientes "agent" — UA do Codex CLI passa (testado 2026-11-05);
 # UA genérico recebe 401 "unauthorized client detected".
 AR_UA = "codex_cli_rs/0.42.0 (Windows 11; x86_64) windows"

@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """testar_auditor_v6.py — auditoria cruzada do episódio recém-gerado.
 
-Criação: gpt-6.2-astra (usado por teste_autoepisodio_60s.py).
-Auditoria: o OUTRO modelo (gpt-6.2-sol), escolhido por /api/auditar quando
-modelo_criador = gpt-6.2-astra.
+Criação: gpt-6.2-sol (usado por teste_autoepisodio_60s.py).
+Auditoria: o OUTRO modelo (deepseek-v4.1-flash), escolhido por /api/auditar
+quando modelo_criador = gpt-6.2-sol.
 
 Uso: python testar_auditor_v6.py
 Chaves NUNCA são impressas.

@@ -17,7 +17,7 @@ obediência ao JSON 15% · eficiência/concisão 10%.
 Uso:
   python benchmark_v6.py            # modo seco: mostra plano, tarefas e fixture, SEM chamadas
   python benchmark_v6.py --run      # executa (servidor ligado, chaves em config_secret.json)
-  python benchmark_v6.py --run --modelos gpt-6.2-astra gpt-6.2-sol
+  python benchmark_v6.py --run --modelos gpt-6.2-sol deepseek-v4.1-flash
 
 AVISO: --run faz várias chamadas longas (5–15 min cada) e custa tokens.
 """
@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BASE = "http://127.0.0.1:8756"
-AR_MODELOS = ["gpt-6.2-astra", "gpt-6.2-sol"]
+AR_MODELOS = ["gpt-6.2-sol", "deepseek-v4.1-flash"]  # astra saiu do catálogo (02/12/2026)
 PESOS = {"criatividade": 0.25, "causalidade": 0.25, "continuidade": 0.25,
          "obediencia_json": 0.15, "eficiencia": 0.10}
 SAIDA = Path(__file__).resolve().parent.parent / "BENCHMARK_V6_RESULTADO.json"

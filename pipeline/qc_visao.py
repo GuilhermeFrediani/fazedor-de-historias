@@ -49,7 +49,7 @@ def _chave():
 # - `temperature` nao e suportado; modelos RACIOCINAM (reasoning low + orcamento folgado)
 # - sincrono estoura 504 do ALB → stream obrigatorio
 AR_BASE = "https://agentrouter.org/v1"
-AR_MODELOS = ["gpt-6.2-astra", "gpt-6.2-sol"]
+AR_MODELOS = ["gpt-6.2-sol", "deepseek-v4.1-flash"]  # astra saiu do catálogo (02/12/2026)
 AR_UA = "codex_cli_rs/0.42.0 (Windows 11; x86_64) windows"
 
 

@@ -51,7 +51,7 @@ mensagens = [
 t0 = time.time()
 j = post(BASE + "/api/gerar", {"api": {"kind": "responses", "endpoint":
         "https://agentrouter.org/v1/responses", "key": pega(BASE + "/api/fcfg")["ar_key"],
-        "model": "gpt-6.2-astra", "temperature": 0.8, "max_tokens": 96000,
+        "model": "gpt-6.2-sol", "temperature": 0.8, "max_tokens": 96000,
         "na_fallback": True}, "messages": mensagens})
 print("LAPIDAÇÃO: %.1fs · modelo=%s · cru=%d chars" %
       (time.time() - t0, j.get("modelo"), len(j.get("cru", ""))))

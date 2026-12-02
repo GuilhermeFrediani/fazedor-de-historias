@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """CERTIFICADOR AGENTROUTER — prova que os 3 modelos conhecem o pipeline.
 
-Para cada modelo (gpt-6.2-astra, gpt-6.2-sol):
+Para cada modelo (gpt-6.2-sol, deepseek-v4.1-flash):
   1. monta o historico EXATAMENTE como a UI (sistema 14 regras + exemplo + ideia)
   2. POST /api/gerar (rota real do app → kind responses → /v1/responses)
   3. POST /api/validar (as 14 regras do montar_prompts.py)
@@ -13,8 +13,8 @@ import json, io, sys, time, urllib.request
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 BASE = "http://127.0.0.1:8756"
 AR_ENDPOINT = "https://agentrouter.org/v1/responses"
-MODELOS = ("gpt-6.2-astra", "gpt-6.2-sol")
-if len(sys.argv) > 1:                      # ex.: python certificar_agentrouter.py gpt-6.2-astra
+MODELOS = ("gpt-6.2-sol", "deepseek-v4.1-flash")  # astra saiu do catálogo (02/12/2026)
+if len(sys.argv) > 1:                      # ex.: python certificar_agentrouter.py gpt-6.2-sol
     MODELOS = tuple(sys.argv[1:])
 CF = "```"
 IDEIA = ("Contratados para tirar as cracas do casco de um navio encalhado na praia. "

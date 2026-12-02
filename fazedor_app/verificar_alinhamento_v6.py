@@ -72,7 +72,8 @@ def main():
 
     # 3. Formatos e modelos
     check("FORMATOS = 3/6/30", sorted(app.FORMATOS) == [3, 6, 30], str(sorted(app.FORMATOS)))
-    check("AgentRouter 6.2", app.AR_MODELOS == ["gpt-6.2-astra", "gpt-6.2-sol"],
+    check("AgentRouter par de agentes",
+          app.AR_MODELOS == ["gpt-6.2-sol", "deepseek-v4.1-flash"],
           ", ".join(app.AR_MODELOS))
     fapp = (APP / "fazedor_app.py").read_text(encoding="utf-8")
     check("/api/auditar ativo", '"/api/auditar"' in fapp and "def _auditar(" in fapp)

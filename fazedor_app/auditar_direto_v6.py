@@ -24,20 +24,18 @@ def main():
         raise SystemExit("Uso: python auditar_direto_v6.py <pasta>")
     pasta = Path(sys.argv[1])
     ep = json.loads((pasta / "episodio.json").read_text(encoding="utf-8"))
-    ledger = {"episode_state": {
-        "objects": ep.get("objetos_plantados") or [],
-        "character_positions": {"teo": "left", "juca": "right"},
-        "persistent_consequences": [],
-    }}
+    # NAO fabricamos state_ledger (posicoes fixas induzem veredito falso) — o
+    # auditor recebe o episodio e o ledger embutido nele, se houver.
     mensagens = [
-        {"role": "user", "content": auditor_v6.mensagem_usuario(ep, ledger)}
+        {"role": "user", "content": auditor_v6.mensagem_usuario(ep, None)}
     ]
     key = app.ler_chave_agentrouter()
     if not key:
         raise SystemExit("sem chave AgentRouter")
 
     print("=" * 78)
-    print("AUDITORIA DIRETA | criador=gpt-6.2-astra -> auditor=gpt-6.2-sol", flush=True)
+    print("AUDITORIA DIRETA | criador=gpt-6.2-sol -> auditor=deepseek-v4.1-flash",
+          flush=True)
     print("episódio:", ep.get("titulo"), "| clipes:", len(ep.get("shots") or []), flush=True)
 
     txt = None
@@ -47,9 +45,10 @@ def main():
         if espera:
             time.sleep(espera)
         try:
-            print(">>> chamando gpt-6.2-sol (orcamento %d)..." % orcamento, flush=True)
+            print(">>> chamando deepseek-v4.1-flash (orcamento %d)..." % orcamento,
+                  flush=True)
             txt, uso, rid = app.agentrouter_responses(
-                key, "gpt-6.2-sol", mensagens, orcamento,
+                key, "deepseek-v4.1-flash", mensagens, orcamento,
                 sistema=auditor_v6.PROMPT_AUDITOR_V6)
             break
         except Exception as e:
@@ -58,7 +57,7 @@ def main():
     if txt is None:
         raise SystemExit("XX auditor falhou: " + str(ultimo))
 
-    cru = pasta / "auditoria_cru_v6.txt"
+    cru = pasta / "auditoria_direta_cru_v6.txt"
     cru.write_text(txt, encoding="utf-8")
     print(">>> bruto salvo:", cru, "| uso:", uso, flush=True)
 
@@ -69,7 +68,8 @@ def main():
         print("CRU (2000):", txt[:2000], flush=True)
         raise SystemExit(2)
 
-    (pasta / "auditoria_v6.json").write_text(
+    # arquivo SEPARADO: nao sobrescreve a auditoria_v6.json do pipeline (Sol/loop)
+    (pasta / "auditoria_direta_v6.json").write_text(
         json.dumps(rel, ensure_ascii=False, indent=2), encoding="utf-8")
     a = rel.get("auditoria") or {}
     print("\nSTATUS:", a.get("status"), "| nota geral:", a.get("nota_geral"))

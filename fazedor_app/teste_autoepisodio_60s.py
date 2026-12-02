@@ -140,7 +140,7 @@ def avaliar(ep):
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# GATE FINAL: auditoria independente (Sol) + correção do Astra
+# GATE FINAL: auditoria independente (o outro modelo) + correção do criador
 # ─────────────────────────────────────────────────────────────────────────────
 def _reset_gate(motivo):
     """Uma história reprovada zera a sequência: o smoke exige 3 aprovadas seguidas."""
@@ -175,7 +175,7 @@ def _registra_gate(slug, rel):
 
 
 def auditar(ep, fcfg):
-    """Chama /api/auditar (Sol). Exige relatório JSON válido; tenta 2x.
+    """Chama /api/auditar (o outro modelo). Exige relatório JSON válido; tenta 2x.
 
     NÃO inventamos state_ledger: um ledger com posições fixas (ex.: "teo":
     "left" sempre) induziria o auditor a marcar continuidade falsa quando o
@@ -190,7 +190,7 @@ def auditar(ep, fcfg):
     }
     ultimo = ""
     for tent in (1, 2):
-        print(">>> auditoria independente (Sol) - tentativa %d/2 (~3 min)..." % tent,
+        print(">>> auditoria independente (o outro modelo) - tentativa %d/2 (~3 min)..." % tent,
               flush=True)
         st, j = _post("/api/auditar", corpo, timeout=2400)
         if (st == 200 and isinstance(j.get("relatorio"), dict)
@@ -201,17 +201,25 @@ def auditar(ep, fcfg):
     raise RuntimeError("auditoria sem relatorio JSON valido (%s)" % ultimo)
 
 
+def _relatorio_de(rel):
+    """Aceita a resposta completa do /api/auditar ({relatorio: ...}) OU o
+    relatório puro gravado por auditar_direto_v6.py ({auditoria, problemas})."""
+    if isinstance(rel, dict) and isinstance(rel.get("relatorio"), dict):
+        return rel["relatorio"]
+    return rel if isinstance(rel, dict) else {}
+
+
 def auditoria_aprovada(rel):
     """Critério do gate (calibrado 27/11 com o usuário).
 
-    O Sol é o dono de CRITICAS e ALTAS de causalidade — médias e baixas são
+    O auditor (o outro modelo) é o dono de CRITICAS e ALTAS de causalidade — médias e baixas são
     ajuste fino e não bloqueiam o render. O gate aceita:
       - status APROVADO ou CORRECAO_NECESSARIA;
       - zero críticas e zero altas (campos E lista de problemas);
       - causalidade >= 8;
       - as 3 camadas presentes e NENHUMA REPROVADO.
     """
-    a = (rel.get("relatorio") or {}).get("auditoria") or {}
+    a = _relatorio_de(rel).get("auditoria") or {}
     notas = a.get("notas") or {}
     try:
         causalidade = float(notas.get("causalidade", 0) or 0)
@@ -225,7 +233,7 @@ def auditoria_aprovada(rel):
         altas = int(a.get("falhas_altas", 1) or 0)
     except Exception:
         altas = 1
-    probs = (rel.get("relatorio") or {}).get("problemas") or []
+    probs = _relatorio_de(rel).get("problemas") or []
     severidades = [str(p.get("severidade", "")).upper() for p in probs]
     tem_critico = any(s.startswith("CRIT") for s in severidades)
     tem_alto = any(s.startswith("ALTO") for s in severidades)
@@ -243,19 +251,62 @@ def auditoria_aprovada(rel):
             and nenhuma_reprovada)
 
 
-def mensagem_correcao_auditoria(rel):
-    r = rel.get("relatorio") or {}
+_RE_AFIRMA_QUEBRA = re.compile(
+    r"(literalmente igual|igualdade literal|nao e igual|não é igual|nao casa|"
+    r"não casa|difiere|diferente do estado|contrariando a igualdade)", re.I)
+
+
+def _norm_estado(t):
+    return " ".join(str(t or "").lower().strip().rstrip(".").split())
+
+
+def _problema_confere(p, ep):
+    """Anti-alucinação (DeepSeek fabricou evidência no 1º uso): se o problema
+    AFIRMA desigualdade entre estado_out(N-1) e estado_in(N), confere o par real.
+    Se os estados citados são idênticos, o problema é falso — não vira correção."""
+    campo = str(p.get("campo") or "").lower()
+    texto = str(p.get("problema") or "")
+    if "estado" not in campo or not _RE_AFIRMA_QUEBRA.search(texto):
+        return True
+    try:
+        clipe = int(p.get("clipe") or 0)
+    except Exception:
+        return True
+    shots = ep.get("shots") or []
+    if not 1 <= clipe <= len(shots):
+        return True
+    s = shots[clipe - 1]
+    if "estado_in" in campo and clipe >= 2:
+        a, b = shots[clipe - 2].get("estado_out", ""), s.get("estado_in", "")
+    elif "estado_out" in campo:
+        a, b = s.get("estado_in", ""), s.get("estado_out", "")
+    else:
+        return True
+    return _norm_estado(a) != _norm_estado(b)   # confere se REALMENTE difere
+
+
+def mensagem_correcao_auditoria(rel, episodio=None):
+    r = _relatorio_de(rel)
     probs = r.get("problemas") or []
     linhas = []
+    descartados = 0
     for p in probs[:14]:
+        if episodio is not None and not _problema_confere(p, episodio):
+            descartados += 1
+            print("  (!) problema descartado — evidencia nao confere: [clipe %s] %s"
+                  % (p.get("clipe"), str(p.get("problema"))[:120]), flush=True)
+            continue
         linhas.append("- clipe %s | %s | %s: %s | correcao: %s | dependentes: %s" % (
             p.get("clipe"), p.get("severidade"), p.get("campo"),
             str(p.get("problema", ""))[:400], str(p.get("correcao_sugerida", ""))[:400],
             p.get("campos_dependentes")))
     if not linhas:
         linhas = ["- o auditor reprovou sem lista; corrija causalidade/fisica pelo resumo."]
+    elif descartados:
+        linhas.insert(0, "- AVISO: %d problema(s) do auditor foram descartados porque a "
+                         "evidencia nao confere com o episodio real. Ignore-os." % descartados)
     return (
-        "O AUDITOR INDEPENDENTE (SOL) REPROVOU este episodio. Corrija APENAS os "
+        "O AUDITOR INDEPENDENTE (o outro modelo) REPROVOU este episodio. Corrija APENAS os "
         "problemas abaixo, sem reescrever o resto — preservar o render vale tanto "
         "quanto corrigir: a versao auditada ja passou no validador com render >= 7. "
         "Devolva O JSON COMPLETO no formato PROMPT_MESTRE_V6 (RESUMO curto + um unico "
@@ -333,9 +384,9 @@ def main():
         _reset_gate("autoepisodio nao ficou valido em 4 rodadas")
         raise SystemExit("XX autoepisodio nao ficou valido em 4 rodadas (1 + 3 correções)")
 
-    # ── GATE FINAL: auditoria independente (Sol) ─────────────────────────────
+    # ── GATE FINAL: auditoria independente (o outro modelo) ──────────────────
     print("\n" + "=" * 78)
-    print(">>> AUDITORIA INDEPENDENTE (Sol) — o criador nao aprova o proprio trabalho")
+    print(">>> AUDITORIA INDEPENDENTE — o criador nao aprova o proprio trabalho")
     print("=" * 78, flush=True)
     rel = None
     aprovado = False
@@ -364,7 +415,7 @@ def main():
         # mostra os problemas SEMPRE (inclusive na ultima rodada, quando o loop
         # quebra — sem isso o veredito final fica sem diagnostico no log)
         print("\n--- auditoria REPROVOU (%s) ---"
-              % ("ultima rodada" if a_rodada == 3 else "Astra corrige rodada %d/2"
+              % ("ultima rodada" if a_rodada == 3 else "criador corrige rodada %d/2"
                  % a_rodada), flush=True)
         for p in ((rel.get("relatorio") or {}).get("problemas") or [])[:10]:
             print("  [clipe %s] %s / %s: %s" % (p.get("clipe"), p.get("severidade"),
@@ -373,7 +424,7 @@ def main():
             break
         mensagens = mensagens + [
             {"role": "assistant", "content": (cru or "")[:60000]},
-            {"role": "user", "content": mensagem_correcao_auditoria(rel)},
+            {"role": "user", "content": mensagem_correcao_auditoria(rel, episodio)},
         ]
         j = gerar(pieces, fcfg, mensagens)
         (EPISODIOS / "_ultima_geracao.json").write_text(
@@ -463,7 +514,7 @@ def main():
     print(">>> GATE V6: %d/3 historias aprovadas consecutivas%s"
           % (g.get("consecutivas", 0),
              " - SMOKE LIBERADO" if g.get("consecutivas", 0) >= 3 else ""))
-    print("\n>>> TESTE DO MOTOR OK — episódio válido (3 camadas) + auditoria Sol "
+    print("\n>>> TESTE DO MOTOR OK — episódio válido (3 camadas) + auditoria "
           "aprovada.")
 
 
