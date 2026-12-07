@@ -1,22 +1,22 @@
 {
-  "cru": "```json\n{\"auditoria\":{\"status\":\"CORRECAO_NECESSARIA\",\"nota_geral\":7.6,\"notas\":{\"estetica\":8.0,\"personagens\":8.5,\"acting_gags\":7.5,\"continuidade\":7.5,\"causalidade\":7.0,\"ritmo\":8.0},\"falhas_criticas\":0,\"falhas_altas\":3,\"falhas_medias\":2,\"falhas_baixas\":2,\"camadas\":{\"estrutural\":{\"status\":\"APROVADO\",\"falhas_criticas\":0,\"falhas_altas\":0},\"narrativa\":{\"status\":\"CORRECAO_NECESSARIA\",\"falhas_criticas\":0,\"falhas_altas\":1},\"visual_fisica\":{\"status\":\"CORRECAO_NECESSARIA\",\"falhas_criticas\":0,\"falhas_altas\":2}}},\"problemas\":[{\"clipe\":5,\"severidade\":\"ALTO\",\"campo\":\"estado_out / set_historia / objetos_plantados\",\"problema\":\"A 'low glazed outlet' (saída baixa de vidro) é o elemento de que depende todo o payoff, mas aparece pela primeira vez já mascarada no clipe 5. Não existe em set_historia, não é plantada nos clipes 1-4, não é enquadrada antes e não consta de objetos_plantados. O público vê a bandeja escurecer sem ter visto o que foi tapado.\",\"evidencia\":\"Clipe 1: 'the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray' (a luz sai por algum lugar nunca mostrado). Clipe 5 estado_out: 'the low glazed outlet is masked'. Set_historia descreve apenas 'front face a glazed pane' e 'sealed lamp pod', sem saída baixa.\",\"correcao_sugerida\":\"Acrescentar a saída baixa de vidro ao set_historia e mostrar o facho saindo por ela em pelo menos um plano dos clipes 1-2 (ainda desobstruída), além de incluí-la em objetos_plantados.\",\"campos_dependentes\":[\"set_historia\",\"objetos_plantados\",\"estado_in do clipe 1\",\"estado_out dos clipes 2, 3 e 4\",\"estado_in do clipe 5\"]},{\"clipe\":2,\"severidade\":\"ALTO\",\"campo\":\"fisica / causa / estado_out\",\"problema\":\"Geometria do caminho de luz é contraditória. O difusor é assentado na sede do carro, que fica no TOPO da caixa ('The box top carries a sliding steel carrier'), mas o efeito declarado é espalhar o facho que sai pela saída BAIXA até a bandeja ao fundo da bancada. Um vidro apoiado no topo não atravessa um facho baixo. O mesmo ocorre no clipe 5, onde a maquete assentada no topo 'mascara' a saída baixa e ainda reflete no teto interno.\",\"evidencia\":\"Clipe 2 plano 2-3: 'lowers the glass diffuser... until its rim clinks into the steel recess' e 'As the glass moves into the light path, the little spot spreads across the ceramic tray'. Clipe 5 estado_out: 'the low glazed outlet is masked'.\",\"correcao_sugerida\":\"Definir no set_historia que a sede do carro desce por uma fenda e posiciona a peça diretamente sobre o facho baixo (ou que a saída baixa fica sob a sede), de modo que difusor e maquete fiquem de fato no caminho óptico.\",\"campos_dependentes\":[\"set_historia\",\"estado_in do clipe 1\",\"clipe 2 planos 2-3\",\"clipe 5 estado_out\"]},{\"clipe\":6,\"severidade\":\"ALTO\",\"campo\":\"payoff_visual / otimismo_final / estado_out\",\"problema\":\"O estado luminoso final é idêntico ao do clipe 1: um pequeno ponto na bandeja. O difusor — o item do serviço pedido — nunca volta à sede e fica na bancada. O otimismo_final afirma que 'A capitã enfim tem luz na bandeja', mas ela já tinha exatamente essa luz no clipe 1 e chegou a ter um facho largo no clipe 2. O episódio termina com o serviço desfeito e nenhum ganho líquido para o pedido da capitã.\",\"evidencia\":\"Clipe 1 estado_in: 'a small spot falls in the tray'. Clipe 6 estado_out: 'the charred foil-faced accordion card is curled back in its seat... the low glazed outlet is clear' + 'holding the blank invoice in the small spot over the ceramic tray'; o difusor permanece 'on the right ledge'.\",\"correcao_sugerida\":\"Fazer o payoff devolver um resultado visivelmente diferente do inicial (por exemplo, a chama derrete/assenta a maquete carbonizada na forma de um difusor torto, alargando o facho para além do ponto original) ou mostrar JUCA repondo o difusor de vidro sobre o carro entalado ao fim, para que o serviço não fique pulado.\",\"campos_dependentes\":[\"payoff_visual\",\"otimismo_final\",\"assinatura\",\"estado_out do clipe 6\",\"clipe 6 planos 2-3\"]},{\"clipe\":3,\"severidade\":\"MEDIO\",\"campo\":\"causa / planos (00:03.500)\",\"problema\":\"A primeira falha é acionada por uma ação que não decorre do objetivo do personagem: puxar o carro para FORA do facho não é uma tentativa plausível de fazer a luz subir — reduz obviamente a luz. A falha existe porque o roteiro precisa esvaziar a sede para encaixar a maquete no clipe 4, não porque JUCA acredite nela.\",\"evidencia\":\"Causa do clipe 3: 'JUCA tenta redirecionar o foco pelo único movimento do carro: para o lado.' Plano 2: 'draws the carrier sideways to its outer stop. As the seated diffuser slides out of the beam, the broad pool contracts to a small spot'.\",\"correcao_sugerida\":\"Dar a JUCA uma razão concreta e visível para tirar o difusor: por exemplo, ele inclina o carro para tentar apontar o facho para cima e o trilho só permite o curso lateral, ou ele retira o difusor para 'girá-lo' na mão antes de tentar a peça mais larga.\",\"campos_dependentes\":[\"gag do clipe 3\",\"plano 2 do clipe 3\",\"estado_out do clipe 3\",\"estado_in do clipe 4\"]},{\"clipe\":2,\"severidade\":\"MEDIO\",\"campo\":\"gag\",\"problema\":\"O mesmo beat — o oficial levanta o cotovelo/os braços ao redor do disco escuro — é repetido praticamente sem variação nos clipes 1, 2, 3 e 4. É repetição sem desenvolvimento suficiente para sustentar quatro clipes.\",\"evidencia\":\"Clipe 1: 'frames it with raised hands'; clipe 2: 'The officer lifts one elbow to frame the disk'; clipe 3: 'spreads his hands around its full width'; clipe 4: 'again spreads his arms around the disk'.\",\"correcao_sugerida\":\"Variar o gesto do oficial a cada aparição (medir o disco com a régua dele mesmo, apontar a lâmpada, gesticular em degradê de impaciência) mantendo o mesmo pedido.\",\"campos_dependentes\":[\"gag dos clipes 1-4\",\"planos dos clipes 2, 3 e 4\"]},{\"clipe\":1,\"severidade\":\"BAIXO\",\"campo\":\"herda_de\",\"problema\":\"O contrato define herda_de a partir do clipe 2 (herança do estado anterior). O clipe 1 traz herda_de preenchido com 'high dark signal disk', que não é um estado herdado.\",\"evidencia\":\"Clipe 1: \\\"herda_de\\\": \\\"high dark signal disk\\\".\",\"correcao_sugerida\":\"Remover o valor do clipe 1 ou deixá-lo vazio.\",\"campos_dependentes\":[]},{\"clipe\":6,\"severidade\":\"BAIXO\",\"campo\":\"continuidade\",\"problema\":\"Dois desencontros textuais: (a) o item 3 fala em 'seda de aço', provável erro por 'sede de aço', termo usado nos estados; (b) o item 1 afirma que TÉO permanece com a régua e a nota fiscal, mas os estados mantêm a nota na bancada do clipe 1 ao 5.\",\"evidencia\":\"continuidade[2]: 'A caixa de aço fechada, o carro e a seda de aço permanecem na bancada'; continuidade[0]: 'TÉO permanece à esquerda com a régua de aço e a nota fiscal dobrada'; estado_in clipe 1 e seguintes: 'the blank invoice lies on the left ledge'.\",\"correcao_sugerida\":\"Corrigir para 'sede de aço' e reescrever o item 1 indicando que a nota fiscal permanece na bancada até o clipe 6, quando TÉO a entrega.\",\"campos_dependentes\":[\"continuidade[0]\",\"continuidade[2]\"]}],\"correcoes\":[{\"clipe\":5,\"campo\":\"set_historia\",\"valor_corrigido\":\"SET: Claymation interior of a naval maintenance workshop. A heavy steel inspection bench fills the frame: a rectangular steel lamp box sits closed on the bench, its front face a glazed pane and a LOW GLAZED OUTLET at its rear base aiming at the ceramic tray; inside, a sealed lamp pod keeps a small amber clay nub always lit. The box top carries a sliding steel carrier on side guides whose SEAT DROPS THROUGH A SLOT AND SITS DIRECTLY OVER THE NUB AND THE LOW OUTLET; a fixed guide lip stands above the rail. To the rear of the bench, a shallow ceramic inspection tray stands low, and above it a tall dark glass signal disk rises on a steel collar. A wooden ledge on the left holds a folded blank invoice; a wooden ledge on the right holds props. Amber worklight grazes the steel edges; the rest of the workshop stays dim.\"},{\"clipe\":5,\"campo\":\"objetos_plantados\",\"valor_corrigido\":\"acrescentar entrada: {\\\"objeto\\\":\\\"saída baixa de vidro\\\",\\\"plantado_no_clipe\\\":1,\\\"pago_no_clipe\\\":6} e mostrar o facho saindo por ela, desobstruída, no clipe 1\"},{\"clipe\":6,\"campo\":\"payoff_visual\",\"valor_corrigido\":\"A caixa faz um sinal luminoso para o seu próprio teto enquanto o disco do oficial continua apagado. A maquete se enrola com a chama e assenta carbonizada na sede numa curva larga e torta; o facho baixo volta alargado por essa crosta, maior do que o ponto original, e ilumina a nota fiscal inteira, não só um canto.\"},{\"clipe\":6,\"campo\":\"otimismo_final\",\"valor_corrigido\":\"A capitã enfim tem luz larga na bandeja, agora maior do que o ponto de antes. TÉO entrega a nota com toda a formalidade, e JUCA baixa os ombros, satisfeito com o serviço.\"},{\"clipe\":6,\"campo\":\"estado_out\",\"valor_corrigido\":\"... the steel carrier is shut; the charred foil-faced accordion card is curled back in its seat as a wide, misshapen scorched lens and the flame is out; the front pane is intact; the sealed lamp pod is on and the low glazed outlet is clear, throwing a broad scorched-edged pool across the ceramic tray; the steel ruler lies on the left ledge and the glass diffuser lies on the right ledge.\"},{\"clipe\":3,\"campo\":\"causa\",\"valor_corrigido\":\"O oficial insiste no disco alto apagado. TÉO passa a medir sua largura; JUCA tenta girar a luz inclinando o carro, mas o trilho só corre de lado, e o difusor correto sai do facho.\"},{\"clipe\":1,\"campo\":\"herda_de\",\"valor_corrigido\":\"\"},{\"clipe\":6,\"campo\":\"continuidade\",\"valor_corrigido\":\"[0] TÉO permanece à esquerda com a régua de aço; a nota fiscal dobrada fica na bancada até o clipe 6, quando ele a entrega. [2] A caixa de aço fechada, o carro e a sede de aço permanecem na bancada; todo o dano acumula dentro da caixa.\"}],\"resumo\":\"Estrutura aprovada: JSON válido, 6 clipes com 6 estágios corretos, dur 10, três planos cronológicos por clipe, estados consecutivos literalmente iguais em todas as cinco transições, foley com material+evento, música instrumental presente, som bucal moderado (suspiro no 2, grunhido no 4, suspiro no 6, um por clipe), sem fala, sem boing/twang. Nenhuma falha crítica. Três falhas altas impedem aprovação: (1) a 'low glazed outlet', da qual depende todo o payoff, nunca é plantada nem mostrada antes de ser mascarada no clipe 5; (2) o caminho óptico é contraditório — o difusor assentado no topo da caixa não pode espalhar um facho que sai pela saída baixa até a bandeja; (3) o estado luminoso final é idêntico ao do clipe 1, o difusor do serviço pedido nunca volta à sede e o otimismo_final promete um ganho que não existe em quadro. Somam-se duas médias (a falha do clipe 3 é acionada por uma ação que não decorre do objetivo de JUCA; repetição do mesmo gesto do oficial em quatro clipes) e duas baixas (herda_de preenchido no clipe 1; 'seda de aço' e divergência sobre a nota fiscal na lista de continuidade). Corrigidos os três pontos altos, o episódio fica aprovável.\"}\n```",
+  "cru": "```json\n{\"auditoria\":{\"status\":\"CORRECAO_NECESSARIA\",\"nota_geral\":8.3,\"notas\":{\"estetica\":8.5,\"personagens\":8.0,\"acting_gags\":8.0,\"continuidade\":8.5,\"causalidade\":8.0,\"ritmo\":8.5},\"falhas_criticas\":0,\"falhas_altas\":0,\"falhas_medias\":1,\"falhas_baixas\":5,\"camadas\":{\"estrutural\":{\"status\":\"APROVADO\",\"falhas_criticas\":0,\"falhas_altas\":0},\"narrativa\":{\"status\":\"CORRECAO_NECESSARIA\",\"falhas_criticas\":0,\"falhas_altas\":0},\"visual_fisica\":{\"status\":\"APROVADO\",\"falhas_criticas\":0,\"falhas_altas\":0}}},\"problemas\":[{\"clipe\":4,\"severidade\":\"MEDIO\",\"campo\":\"planos\",\"problema\":\"A troca do difusor de vidro pela maquete sanfonada é feita sobre a caixa, à vista dos dois clientes, e nenhum plano encena por que eles não reagem; só a cegueira de TÉO é encenada (lateral de aço).\",\"evidencia\":\"c4 planos 1–3: o oficial 'again spreads his arms around the disk' e a capitã não é enquadrada; a troca ocorre no topo da caixa, entre os dois clientes, sem plano que mostre a atenção deles desviada ou o corpo de JUCA bloqueando a ação.\",\"correcao_sugerida\":\"No plano 1 ou 2, enquadrar a capitã curvada sobre a bandeja e o oficial de costas para a bancada, de frente para o disco (ou JUCA de costas para eles, bloqueando a caixa), de modo que a troca fique fora do ângulo dos dois.\",\"campos_dependentes\":[\"planos do clipe 4\",\"estado_out do clipe 4\",\"planos do clipe 5\"]},{\"clipe\":6,\"severidade\":\"BAIXO\",\"campo\":\"causa\",\"problema\":\"A causa declara 'calor acumulado atrás do vidro', mas o plano mostra a ignição imediata no contato, sem fumaça, brasa ou atraso; o ressalto nunca foi mostrado quente antes.\",\"evidencia\":\"c6 plano 1: 'sags until it touches the fixed amber clay nub and stops there. A dark line runs into the first fold from that point, and a stubby flame opens'; nenhum clipe estabelece calor no ressalto.\",\"correcao_sugerida\":\"Acrescentar um fio de fumaça/brasa no ponto de contato antes da chama (ou um vislumbre de calor no ressalto no clipe 5) e ajustar a causa para 'o contato aquece a borda de papel, que solta fumaça e então acende'.\",\"campos_dependentes\":[\"causa do clipe 6\",\"planos[0].texto do clipe 6\",\"som do clipe 6\"]},{\"clipe\":3,\"severidade\":\"BAIXO\",\"campo\":\"herda_de\",\"problema\":\"O valor herdado não corresponde ao estado final do clipe 2.\",\"evidencia\":\"c2 estado_out: 'steel carrier is shut with the glass diffuser seated; a broad pool lights the tray'; c3 herda_de: 'high dark signal disk'.\",\"correcao_sugerida\":\"Substituir por 'steel carrier is shut with the glass diffuser seated; a broad pool lights the tray'.\",\"campos_dependentes\":[]},{\"clipe\":0,\"severidade\":\"BAIXO\",\"campo\":\"set_historia\",\"problema\":\"O set não nomeia a régua de aço (prop de assinatura de TÉO), o difusor de vidro nem a maquete sanfonada; a bancada direita diz apenas 'props'.\",\"evidencia\":\"set: 'A wooden ledge on the left holds a folded blank invoice; a wooden ledge on the right holds props'; c1 estado_in exige a régua à esquerda e o difusor e a maquete à direita.\",\"correcao_sugerida\":\"Nomear os três objetos nas prateleiras: régua à esquerda; difusor e maquete à direita.\",\"campos_dependentes\":[\"estado_in do clipe 1\"]},{\"clipe\":0,\"severidade\":\"BAIXO\",\"campo\":\"assinatura\",\"problema\":\"A assinatura fala em 'pontinho de luz', mas o payoff estabelece um leque largo, maior que o ponto original.\",\"evidencia\":\"payoff_visual: 'o facho baixo volta alargado ... maior do que o ponto original, e ilumina a nota fiscal inteira'; c6 estado_out: 'in a broad scorched-edged pool'.\",\"correcao_sugerida\":\"Trocar 'no pontinho de luz da bandeja' por 'no facho largo da bandeja'.\",\"campos_dependentes\":[]},{\"clipe\":0,\"severidade\":\"BAIXO\",\"campo\":\"logline\",\"problema\":\"A logline diz que TÉO mede o disco 'em vez da sede', mas o clipe 2 mostra TÉO medindo a sede/guia com a régua antes de instalar o difusor.\",\"evidencia\":\"c2 planos 1–2: 'TEO draws the steel ruler lightly along the fixed outer guide ... holds the ruler level with the seat'.\",\"correcao_sugerida\":\"Reescrever para 'TÉO mede a sede do difusor, mas depois toma a largura do disco de sinalização como medida do serviço'.\",\"campos_dependentes\":[]}],\"correcoes\":[{\"clipe\":3,\"campo\":\"herda_de\",\"valor_corrigido\":\"steel carrier is shut with the glass diffuser seated; a broad pool lights the tray\"},{\"clipe\":6,\"campo\":\"causa\",\"valor_corrigido\":\"O canto livre curvado apóia o papel da dobra sobre o ressalto sempre aceso; o contato aquece a borda de papel, que solta um fio de fumaça e então acende.\"},{\"clipe\":0,\"campo\":\"set_historia\",\"valor_corrigido\":\"A wooden ledge on the left holds a folded blank invoice and the steel ruler; a wooden ledge on the right holds the glass diffuser and the folded foil-faced accordion card.\"},{\"clipe\":0,\"campo\":\"assinatura\",\"valor_corrigido\":\"TÉO entrega a nota fiscal à capitã, que segura o papel sem escrita visível no facho largo da bandeja.\"},{\"clipe\":0,\"campo\":\"logline\",\"valor_corrigido\":\"Numa oficina naval, TÉO mede a sede do difusor, mas depois toma a largura do disco de sinalização como medida do serviço, e JUCA acaba instalando uma luz que sinaliza para dentro da própria caixa.\"}],\"resumo\":\"Episódio estruturalmente íntegro: 6 clipes com 6 estágios, 3 planos por clipe com horários cronológicos, som e música instrumental em todos, herda_de do clipe 2 ao 6 e estados_in/out literalmente encadeados (nenhuma quebra de continuidade entre clipes). A cadeia serviço→solução correta (difusor no clipe 2)→escolha errada (maquete nos clipes 4–5)→consequência (bloqueio/incêndio)→payoff (facho largo no clipe 6) está em quadro, com contato e transformação visíveis (encaixe, flambagem, contato com o ressalto, combustão e retração). Nenhuma falha crítica. Uma falha média: a troca do difusor é feita à vista dos clientes sem encenação de por que eles não reagem (só a cegueira de TÉO é mostrada). Cinco baixas: calor da ignição não encenado antes da chama; herda_de do clipe 3 trocado; set sem nomear régua/difusor/maquete; assinatura em 'pontinho de luz' contra o facho largo do payoff; logline contra o clipe 2 (TÉO mede a sede antes). Continuidade 8,5 e causalidade 8,0; status global CORRECAO_NECESSARIA pelas falhas média/baixas, sem impedimento de render após os ajustes localizados.\"}\n```",
   "resumo": "",
   "relatorio": {
     "auditoria": {
       "status": "CORRECAO_NECESSARIA",
-      "nota_geral": 7.6,
+      "nota_geral": 8.3,
       "notas": {
-        "estetica": 8.0,
-        "personagens": 8.5,
-        "acting_gags": 7.5,
-        "continuidade": 7.5,
-        "causalidade": 7.0,
-        "ritmo": 8.0
+        "estetica": 8.5,
+        "personagens": 8.0,
+        "acting_gags": 8.0,
+        "continuidade": 8.5,
+        "causalidade": 8.0,
+        "ritmo": 8.5
       },
       "falhas_criticas": 0,
-      "falhas_altas": 3,
-      "falhas_medias": 2,
-      "falhas_baixas": 2,
+      "falhas_altas": 0,
+      "falhas_medias": 1,
+      "falhas_baixas": 5,
       "camadas": {
         "estrutural": {
           "status": "APROVADO",
@@ -26,163 +26,121 @@
         "narrativa": {
           "status": "CORRECAO_NECESSARIA",
           "falhas_criticas": 0,
-          "falhas_altas": 1
+          "falhas_altas": 0
         },
         "visual_fisica": {
-          "status": "CORRECAO_NECESSARIA",
+          "status": "APROVADO",
           "falhas_criticas": 0,
-          "falhas_altas": 2
+          "falhas_altas": 0
         }
       }
     },
     "problemas": [
       {
-        "clipe": 5,
-        "severidade": "ALTO",
-        "campo": "estado_out / set_historia / objetos_plantados",
-        "problema": "A 'low glazed outlet' (saída baixa de vidro) é o elemento de que depende todo o payoff, mas aparece pela primeira vez já mascarada no clipe 5. Não existe em set_historia, não é plantada nos clipes 1-4, não é enquadrada antes e não consta de objetos_plantados. O público vê a bandeja escurecer sem ter visto o que foi tapado.",
-        "evidencia": "Clipe 1: 'the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray' (a luz sai por algum lugar nunca mostrado). Clipe 5 estado_out: 'the low glazed outlet is masked'. Set_historia descreve apenas 'front face a glazed pane' e 'sealed lamp pod', sem saída baixa.",
-        "correcao_sugerida": "Acrescentar a saída baixa de vidro ao set_historia e mostrar o facho saindo por ela em pelo menos um plano dos clipes 1-2 (ainda desobstruída), além de incluí-la em objetos_plantados.",
+        "clipe": 4,
+        "severidade": "MEDIO",
+        "campo": "planos",
+        "problema": "A troca do difusor de vidro pela maquete sanfonada é feita sobre a caixa, à vista dos dois clientes, e nenhum plano encena por que eles não reagem; só a cegueira de TÉO é encenada (lateral de aço).",
+        "evidencia": "c4 planos 1–3: o oficial 'again spreads his arms around the disk' e a capitã não é enquadrada; a troca ocorre no topo da caixa, entre os dois clientes, sem plano que mostre a atenção deles desviada ou o corpo de JUCA bloqueando a ação.",
+        "correcao_sugerida": "No plano 1 ou 2, enquadrar a capitã curvada sobre a bandeja e o oficial de costas para a bancada, de frente para o disco (ou JUCA de costas para eles, bloqueando a caixa), de modo que a troca fique fora do ângulo dos dois.",
         "campos_dependentes": [
-          "set_historia",
-          "objetos_plantados",
-          "estado_in do clipe 1",
-          "estado_out dos clipes 2, 3 e 4",
-          "estado_in do clipe 5"
-        ]
-      },
-      {
-        "clipe": 2,
-        "severidade": "ALTO",
-        "campo": "fisica / causa / estado_out",
-        "problema": "Geometria do caminho de luz é contraditória. O difusor é assentado na sede do carro, que fica no TOPO da caixa ('The box top carries a sliding steel carrier'), mas o efeito declarado é espalhar o facho que sai pela saída BAIXA até a bandeja ao fundo da bancada. Um vidro apoiado no topo não atravessa um facho baixo. O mesmo ocorre no clipe 5, onde a maquete assentada no topo 'mascara' a saída baixa e ainda reflete no teto interno.",
-        "evidencia": "Clipe 2 plano 2-3: 'lowers the glass diffuser... until its rim clinks into the steel recess' e 'As the glass moves into the light path, the little spot spreads across the ceramic tray'. Clipe 5 estado_out: 'the low glazed outlet is masked'.",
-        "correcao_sugerida": "Definir no set_historia que a sede do carro desce por uma fenda e posiciona a peça diretamente sobre o facho baixo (ou que a saída baixa fica sob a sede), de modo que difusor e maquete fiquem de fato no caminho óptico.",
-        "campos_dependentes": [
-          "set_historia",
-          "estado_in do clipe 1",
-          "clipe 2 planos 2-3",
-          "clipe 5 estado_out"
+          "planos do clipe 4",
+          "estado_out do clipe 4",
+          "planos do clipe 5"
         ]
       },
       {
         "clipe": 6,
-        "severidade": "ALTO",
-        "campo": "payoff_visual / otimismo_final / estado_out",
-        "problema": "O estado luminoso final é idêntico ao do clipe 1: um pequeno ponto na bandeja. O difusor — o item do serviço pedido — nunca volta à sede e fica na bancada. O otimismo_final afirma que 'A capitã enfim tem luz na bandeja', mas ela já tinha exatamente essa luz no clipe 1 e chegou a ter um facho largo no clipe 2. O episódio termina com o serviço desfeito e nenhum ganho líquido para o pedido da capitã.",
-        "evidencia": "Clipe 1 estado_in: 'a small spot falls in the tray'. Clipe 6 estado_out: 'the charred foil-faced accordion card is curled back in its seat... the low glazed outlet is clear' + 'holding the blank invoice in the small spot over the ceramic tray'; o difusor permanece 'on the right ledge'.",
-        "correcao_sugerida": "Fazer o payoff devolver um resultado visivelmente diferente do inicial (por exemplo, a chama derrete/assenta a maquete carbonizada na forma de um difusor torto, alargando o facho para além do ponto original) ou mostrar JUCA repondo o difusor de vidro sobre o carro entalado ao fim, para que o serviço não fique pulado.",
+        "severidade": "BAIXO",
+        "campo": "causa",
+        "problema": "A causa declara 'calor acumulado atrás do vidro', mas o plano mostra a ignição imediata no contato, sem fumaça, brasa ou atraso; o ressalto nunca foi mostrado quente antes.",
+        "evidencia": "c6 plano 1: 'sags until it touches the fixed amber clay nub and stops there. A dark line runs into the first fold from that point, and a stubby flame opens'; nenhum clipe estabelece calor no ressalto.",
+        "correcao_sugerida": "Acrescentar um fio de fumaça/brasa no ponto de contato antes da chama (ou um vislumbre de calor no ressalto no clipe 5) e ajustar a causa para 'o contato aquece a borda de papel, que solta fumaça e então acende'.",
         "campos_dependentes": [
-          "payoff_visual",
-          "otimismo_final",
-          "assinatura",
-          "estado_out do clipe 6",
-          "clipe 6 planos 2-3"
+          "causa do clipe 6",
+          "planos[0].texto do clipe 6",
+          "som do clipe 6"
         ]
       },
       {
         "clipe": 3,
-        "severidade": "MEDIO",
-        "campo": "causa / planos (00:03.500)",
-        "problema": "A primeira falha é acionada por uma ação que não decorre do objetivo do personagem: puxar o carro para FORA do facho não é uma tentativa plausível de fazer a luz subir — reduz obviamente a luz. A falha existe porque o roteiro precisa esvaziar a sede para encaixar a maquete no clipe 4, não porque JUCA acredite nela.",
-        "evidencia": "Causa do clipe 3: 'JUCA tenta redirecionar o foco pelo único movimento do carro: para o lado.' Plano 2: 'draws the carrier sideways to its outer stop. As the seated diffuser slides out of the beam, the broad pool contracts to a small spot'.",
-        "correcao_sugerida": "Dar a JUCA uma razão concreta e visível para tirar o difusor: por exemplo, ele inclina o carro para tentar apontar o facho para cima e o trilho só permite o curso lateral, ou ele retira o difusor para 'girá-lo' na mão antes de tentar a peça mais larga.",
-        "campos_dependentes": [
-          "gag do clipe 3",
-          "plano 2 do clipe 3",
-          "estado_out do clipe 3",
-          "estado_in do clipe 4"
-        ]
-      },
-      {
-        "clipe": 2,
-        "severidade": "MEDIO",
-        "campo": "gag",
-        "problema": "O mesmo beat — o oficial levanta o cotovelo/os braços ao redor do disco escuro — é repetido praticamente sem variação nos clipes 1, 2, 3 e 4. É repetição sem desenvolvimento suficiente para sustentar quatro clipes.",
-        "evidencia": "Clipe 1: 'frames it with raised hands'; clipe 2: 'The officer lifts one elbow to frame the disk'; clipe 3: 'spreads his hands around its full width'; clipe 4: 'again spreads his arms around the disk'.",
-        "correcao_sugerida": "Variar o gesto do oficial a cada aparição (medir o disco com a régua dele mesmo, apontar a lâmpada, gesticular em degradê de impaciência) mantendo o mesmo pedido.",
-        "campos_dependentes": [
-          "gag dos clipes 1-4",
-          "planos dos clipes 2, 3 e 4"
-        ]
-      },
-      {
-        "clipe": 1,
         "severidade": "BAIXO",
         "campo": "herda_de",
-        "problema": "O contrato define herda_de a partir do clipe 2 (herança do estado anterior). O clipe 1 traz herda_de preenchido com 'high dark signal disk', que não é um estado herdado.",
-        "evidencia": "Clipe 1: \"herda_de\": \"high dark signal disk\".",
-        "correcao_sugerida": "Remover o valor do clipe 1 ou deixá-lo vazio.",
+        "problema": "O valor herdado não corresponde ao estado final do clipe 2.",
+        "evidencia": "c2 estado_out: 'steel carrier is shut with the glass diffuser seated; a broad pool lights the tray'; c3 herda_de: 'high dark signal disk'.",
+        "correcao_sugerida": "Substituir por 'steel carrier is shut with the glass diffuser seated; a broad pool lights the tray'.",
         "campos_dependentes": []
       },
       {
-        "clipe": 6,
+        "clipe": 0,
         "severidade": "BAIXO",
-        "campo": "continuidade",
-        "problema": "Dois desencontros textuais: (a) o item 3 fala em 'seda de aço', provável erro por 'sede de aço', termo usado nos estados; (b) o item 1 afirma que TÉO permanece com a régua e a nota fiscal, mas os estados mantêm a nota na bancada do clipe 1 ao 5.",
-        "evidencia": "continuidade[2]: 'A caixa de aço fechada, o carro e a seda de aço permanecem na bancada'; continuidade[0]: 'TÉO permanece à esquerda com a régua de aço e a nota fiscal dobrada'; estado_in clipe 1 e seguintes: 'the blank invoice lies on the left ledge'.",
-        "correcao_sugerida": "Corrigir para 'sede de aço' e reescrever o item 1 indicando que a nota fiscal permanece na bancada até o clipe 6, quando TÉO a entrega.",
+        "campo": "set_historia",
+        "problema": "O set não nomeia a régua de aço (prop de assinatura de TÉO), o difusor de vidro nem a maquete sanfonada; a bancada direita diz apenas 'props'.",
+        "evidencia": "set: 'A wooden ledge on the left holds a folded blank invoice; a wooden ledge on the right holds props'; c1 estado_in exige a régua à esquerda e o difusor e a maquete à direita.",
+        "correcao_sugerida": "Nomear os três objetos nas prateleiras: régua à esquerda; difusor e maquete à direita.",
         "campos_dependentes": [
-          "continuidade[0]",
-          "continuidade[2]"
+          "estado_in do clipe 1"
         ]
+      },
+      {
+        "clipe": 0,
+        "severidade": "BAIXO",
+        "campo": "assinatura",
+        "problema": "A assinatura fala em 'pontinho de luz', mas o payoff estabelece um leque largo, maior que o ponto original.",
+        "evidencia": "payoff_visual: 'o facho baixo volta alargado ... maior do que o ponto original, e ilumina a nota fiscal inteira'; c6 estado_out: 'in a broad scorched-edged pool'.",
+        "correcao_sugerida": "Trocar 'no pontinho de luz da bandeja' por 'no facho largo da bandeja'.",
+        "campos_dependentes": []
+      },
+      {
+        "clipe": 0,
+        "severidade": "BAIXO",
+        "campo": "logline",
+        "problema": "A logline diz que TÉO mede o disco 'em vez da sede', mas o clipe 2 mostra TÉO medindo a sede/guia com a régua antes de instalar o difusor.",
+        "evidencia": "c2 planos 1–2: 'TEO draws the steel ruler lightly along the fixed outer guide ... holds the ruler level with the seat'.",
+        "correcao_sugerida": "Reescrever para 'TÉO mede a sede do difusor, mas depois toma a largura do disco de sinalização como medida do serviço'.",
+        "campos_dependentes": []
       }
     ],
     "correcoes": [
       {
-        "clipe": 5,
-        "campo": "set_historia",
-        "valor_corrigido": "SET: Claymation interior of a naval maintenance workshop. A heavy steel inspection bench fills the frame: a rectangular steel lamp box sits closed on the bench, its front face a glazed pane and a LOW GLAZED OUTLET at its rear base aiming at the ceramic tray; inside, a sealed lamp pod keeps a small amber clay nub always lit. The box top carries a sliding steel carrier on side guides whose SEAT DROPS THROUGH A SLOT AND SITS DIRECTLY OVER THE NUB AND THE LOW OUTLET; a fixed guide lip stands above the rail. To the rear of the bench, a shallow ceramic inspection tray stands low, and above it a tall dark glass signal disk rises on a steel collar. A wooden ledge on the left holds a folded blank invoice; a wooden ledge on the right holds props. Amber worklight grazes the steel edges; the rest of the workshop stays dim."
-      },
-      {
-        "clipe": 5,
-        "campo": "objetos_plantados",
-        "valor_corrigido": "acrescentar entrada: {\"objeto\":\"saída baixa de vidro\",\"plantado_no_clipe\":1,\"pago_no_clipe\":6} e mostrar o facho saindo por ela, desobstruída, no clipe 1"
-      },
-      {
-        "clipe": 6,
-        "campo": "payoff_visual",
-        "valor_corrigido": "A caixa faz um sinal luminoso para o seu próprio teto enquanto o disco do oficial continua apagado. A maquete se enrola com a chama e assenta carbonizada na sede numa curva larga e torta; o facho baixo volta alargado por essa crosta, maior do que o ponto original, e ilumina a nota fiscal inteira, não só um canto."
-      },
-      {
-        "clipe": 6,
-        "campo": "otimismo_final",
-        "valor_corrigido": "A capitã enfim tem luz larga na bandeja, agora maior do que o ponto de antes. TÉO entrega a nota com toda a formalidade, e JUCA baixa os ombros, satisfeito com o serviço."
-      },
-      {
-        "clipe": 6,
-        "campo": "estado_out",
-        "valor_corrigido": "... the steel carrier is shut; the charred foil-faced accordion card is curled back in its seat as a wide, misshapen scorched lens and the flame is out; the front pane is intact; the sealed lamp pod is on and the low glazed outlet is clear, throwing a broad scorched-edged pool across the ceramic tray; the steel ruler lies on the left ledge and the glass diffuser lies on the right ledge."
-      },
-      {
         "clipe": 3,
-        "campo": "causa",
-        "valor_corrigido": "O oficial insiste no disco alto apagado. TÉO passa a medir sua largura; JUCA tenta girar a luz inclinando o carro, mas o trilho só corre de lado, e o difusor correto sai do facho."
-      },
-      {
-        "clipe": 1,
         "campo": "herda_de",
-        "valor_corrigido": ""
+        "valor_corrigido": "steel carrier is shut with the glass diffuser seated; a broad pool lights the tray"
       },
       {
         "clipe": 6,
-        "campo": "continuidade",
-        "valor_corrigido": "[0] TÉO permanece à esquerda com a régua de aço; a nota fiscal dobrada fica na bancada até o clipe 6, quando ele a entrega. [2] A caixa de aço fechada, o carro e a sede de aço permanecem na bancada; todo o dano acumula dentro da caixa."
+        "campo": "causa",
+        "valor_corrigido": "O canto livre curvado apóia o papel da dobra sobre o ressalto sempre aceso; o contato aquece a borda de papel, que solta um fio de fumaça e então acende."
+      },
+      {
+        "clipe": 0,
+        "campo": "set_historia",
+        "valor_corrigido": "A wooden ledge on the left holds a folded blank invoice and the steel ruler; a wooden ledge on the right holds the glass diffuser and the folded foil-faced accordion card."
+      },
+      {
+        "clipe": 0,
+        "campo": "assinatura",
+        "valor_corrigido": "TÉO entrega a nota fiscal à capitã, que segura o papel sem escrita visível no facho largo da bandeja."
+      },
+      {
+        "clipe": 0,
+        "campo": "logline",
+        "valor_corrigido": "Numa oficina naval, TÉO mede a sede do difusor, mas depois toma a largura do disco de sinalização como medida do serviço, e JUCA acaba instalando uma luz que sinaliza para dentro da própria caixa."
       }
     ],
-    "resumo": "Estrutura aprovada: JSON válido, 6 clipes com 6 estágios corretos, dur 10, três planos cronológicos por clipe, estados consecutivos literalmente iguais em todas as cinco transições, foley com material+evento, música instrumental presente, som bucal moderado (suspiro no 2, grunhido no 4, suspiro no 6, um por clipe), sem fala, sem boing/twang. Nenhuma falha crítica. Três falhas altas impedem aprovação: (1) a 'low glazed outlet', da qual depende todo o payoff, nunca é plantada nem mostrada antes de ser mascarada no clipe 5; (2) o caminho óptico é contraditório — o difusor assentado no topo da caixa não pode espalhar um facho que sai pela saída baixa até a bandeja; (3) o estado luminoso final é idêntico ao do clipe 1, o difusor do serviço pedido nunca volta à sede e o otimismo_final promete um ganho que não existe em quadro. Somam-se duas médias (a falha do clipe 3 é acionada por uma ação que não decorre do objetivo de JUCA; repetição do mesmo gesto do oficial em quatro clipes) e duas baixas (herda_de preenchido no clipe 1; 'seda de aço' e divergência sobre a nota fiscal na lista de continuidade). Corrigidos os três pontos altos, o episódio fica aprovável."
+    "resumo": "Episódio estruturalmente íntegro: 6 clipes com 6 estágios, 3 planos por clipe com horários cronológicos, som e música instrumental em todos, herda_de do clipe 2 ao 6 e estados_in/out literalmente encadeados (nenhuma quebra de continuidade entre clipes). A cadeia serviço→solução correta (difusor no clipe 2)→escolha errada (maquete nos clipes 4–5)→consequência (bloqueio/incêndio)→payoff (facho largo no clipe 6) está em quadro, com contato e transformação visíveis (encaixe, flambagem, contato com o ressalto, combustão e retração). Nenhuma falha crítica. Uma falha média: a troca do difusor é feita à vista dos clientes sem encenação de por que eles não reagem (só a cegueira de TÉO é mostrada). Cinco baixas: calor da ignição não encenado antes da chama; herda_de do clipe 3 trocado; set sem nomear régua/difusor/maquete; assinatura em 'pontinho de luz' contra o facho largo do payoff; logline contra o clipe 2 (TÉO mede a sede antes). Continuidade 8,5 e causalidade 8,0; status global CORRECAO_NECESSARIA pelas falhas média/baixas, sem impedimento de render após os ajustes localizados."
   },
   "uso": {
-    "input_tokens": 11353,
+    "input_tokens": 11654,
     "input_tokens_details": {
-      "cached_tokens": 256
+      "cached_tokens": 7424
     },
-    "output_tokens": 14889,
+    "output_tokens": 44454,
     "output_tokens_details": {
-      "reasoning_tokens": 11494
+      "reasoning_tokens": 42463
     },
-    "total_tokens": 26242
+    "total_tokens": 56108
   },
-  "interaction_id": "055cbae1-e1d8-4d6b-ad3d-09347a47d4ab",
+  "interaction_id": "0c8a86cb-eaed-497c-b38d-b6e46caf9b1c",
   "modelo": "deepseek-v4.1-flash"
 }
