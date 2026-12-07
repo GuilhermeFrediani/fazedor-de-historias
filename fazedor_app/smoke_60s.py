@@ -260,7 +260,10 @@ def render_ancora(key, ep_dir, setdir, slug, st_c01, estado_planejado, props, cl
               "[Shot 1] the opening wide frame holding EXACTLY the state above: every "
               "person and every item at the place the state names, nothing moved and "
               "nothing added; if the state names the client, he stands in frame at that "
-              "place; the puppets hold their positions, breathing."
+              "place; if the state names TWO clients, both stand in frame at their two "
+              "places - count the figures before rendering: two workers PLUS the exact "
+              "number of clients the state names, no third worker, no merged figure; "
+              "the puppets hold their positions, breathing."
               + trava_set(e) + posse_no_clipe(e, 1)
               + contas
               + " AT END: the same wide frame, unchanged. They do not speak and "
