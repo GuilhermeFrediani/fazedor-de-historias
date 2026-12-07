@@ -637,14 +637,17 @@ VERBOS_PROCESSO = ("mede", "medir", "confere", "conferir", "verifica", "aprova",
                    "planeja", "reposiciona", "acompanha", "estima", "define", "registra",
                    "continua trabalhando", "continuam trabalhando", "troca um olhar")
 DANO_INVISIVEL = ("entra em curto", "em curto", "curto-circuito", "curto circuito",
-                  "sobrecarga", "pane", "falha interna", "infraestrutura",
-                  "sistema elétrico", "sistema eletrico", "colapso interno",
-                  "sobrecarga elétrica", "sobrecarga eletrica", "queimad")
-# "pane" dentro de "panel" era falso positivo (planos V6 são em EN). Casa por
-# palavra inteira; "queimad" continua como radical (queimado/queimada/queimar).
+                  "sobrecarga", "pane elétrica", "pane eletrica", "falha interna",
+                  "infraestrutura", "sistema elétrico", "sistema eletrico",
+                  "colapso interno", "sobrecarga elétrica", "sobrecarga eletrica",
+                  "queimad")
+# "pane" isolado era falso positivo DUPLo (planos V6 são em EN: "glazed pane",
+# "front pane" = vidro/painel legítimo da cenografia). O dano invisível PT real
+# é "pane elétrica" — exige o contexto. "queimad" segue como radical.
 RE_DANO_INVISIVEL = re.compile(
-    r"\b(entra em curto|em curto|curto[- ]circuito|sobrecarga(?: el[eé]trica)?|pane|"
-    r"falha interna|infraestrutura|sistema el[eé]trico|colapso interno|queimad\w*)\b", re.I)
+    r"\b(entra em curto|em curto|curto[- ]circuito|sobrecarga(?: el[eé]trica)?|"
+    r"pane el[eé]trica|falha interna|infraestrutura|sistema el[eé]trico|"
+    r"colapso interno|queimad\w*)\b", re.I)
 FORA_DE_QUADRO = ("longe dos dois", "atrás deles", "atras deles", "fora de quadro",
                   "em outra sala", "longe dos trabalhadores", "à distância", "a distancia")
 GESTOS = ("ajeita a boina", "bate o lápis", "bate o lapis", "polegar", "alisa o bigode",

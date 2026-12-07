@@ -280,8 +280,15 @@ def montar_prompt_v4(s, ep, blocos, musica=None, cliente_autorizado=False,
 # ─────────────────────────────────────────────────────────────────────────────
 # 3. VALIDADOR v4 = renderizabilidade (v3, herdada) + MONTAGE + SOM + AR MORTO
 # ─────────────────────────────────────────────────────────────────────────────
+# 02/12/2026: verbo de parar exige SUJEITO PESSOA (raio 40 chars) — "the disk
+# remains dark" é estado de objeto e virava falso positivo de ar morto.
 RE_AR_MORTO = re.compile(
-    r"\b(observ\w+|acompanha\w*|wait(s|ing)?|stays?|stands? (still|there)|"
+    r"\b(teo|juca|he|she|they|both|the clients?|the (?:naval |signal )?"
+    r"(?:captain|officer)|a capit[ãa]|o oficial|os clientes|a zeladora|"
+    r"o s[íi]ndico|o pastor|a pastora|o fazendeiro|a fazendeira|o professor|"
+    r"a professora|o m[eé]dico|a m[eé]dica|o idoso|a idosa|a crian[çc]a|o noivo|"
+    r"a noiva|o motorista|a motorista)\b[^.]{0,40}?\b(observ\w+|acompanha\w*|"
+    r"waits?|waiting|stays?|remains?|watch\w*|stands? (still|there)|"
     r"look at each other|olham um para o outro|fica ao lado|espera\w*)\b", re.I)
 
 RE_SOM_BOCA = ("snort", "sigh", "breath", "exhale", "grunt", "huff", "puff", "whistle",

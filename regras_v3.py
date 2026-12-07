@@ -302,27 +302,38 @@ RE_ACTION_MOVEL = re.compile(
     r"snag|snags|rip|rips|tear|tears|lift|lifts|yank|yanks|wedge|wedges|press|presses|"
     r"stamp|stamps|climb|climbs|spring|springs|swing|swings|pop|pops|eject|ejects)\b", re.I)
 
+# 02/12/2026: verbo de parar agora exige SUJEITO PESSOA num raio de 40 chars —
+# "the disk remains dark" / "the pane stays intact" são estados de OBJETO e
+# viravam falso positivo de ar morto em todo clipe (4 avisos por episódio).
 RE_PARADO = re.compile(
-    r"\b(stays|stay|remains?|waits?|watch\w*|observ\w+|stands? (there|by)|"
-    r"observa\w*|acompanha\w*|espera\w*|fica ao lado)\b", re.I)
+    r"\b(teo|juca|he|she|they|both|the clients?|the (?:naval |signal )?"
+    r"(?:captain|officer)|a capit[ãa]|o oficial|os clientes|a zeladora|"
+    r"o s[íi]ndico|o pastor|a pastora|o fazendeiro|a fazendeira|o professor|"
+    r"a professora|o m[eé]dico|a m[eé]dica|o idoso|a idosa|a crian[çc]a|o noivo|"
+    r"a noiva|o motorista|a motorista)\b[^.]{0,40}?\b(stays?|remains?|waits?|"
+    r"watch\w*|observ\w+|stands? (there|still|by)|observa\w*|acompanha\w*|"
+    r"espera\w*|fica ao lado|olham um para o outro)\b", re.I)
 
 RE_NOMEBRA = re.compile(r"\b(no text|no logo|no watermark|nothing legible)\b", re.I)
 
 # v6 §48: som bucal é MODERADO — máx. 1 por clipe e NUNCA em todos. Termos PT+EN;
 # manter em sincronia com regras_v4.RE_SOM_BOCA (camada montage usa a mesma lista).
-RE_SOM_BOCA_V6 = ("snort", "sigh", "breath", "exhale", "grunt", "huff", "puff",
-                  "whistle", "tongue", "nasal", "swallow",
+RE_SOM_BOCA_V6 = ("snort", "sigh", "breath", "exhale", "inhale", "grunt", "huff",
+                  "puff", "whistle", "tongue", "nasal", "swallow", "sniff",
                   "suspiro", "resfolego", "resfôlego", "grunhido", "bufo", "assobio",
                   "estalo de lingua", "estalo de língua", "engole", "engolir",
-                  "sopro", "inspira", "expira")
+                  "sopro", "inspira", "expira", "fungada", "funga")
 
 # v6: "reação legível" = gesto de corpo visível no campo `reacao` (PT), mesma
 # família de partes de corpo que a camada montage (regras_v4) já aceita.
+# 02/12/2026: aceita singular E plural ("ombros", "palmas", "dedos") — o \b
+# solitário não casava o plural e derrubava reações legítimas.
 RE_GESTO_CORPO = re.compile(
-    r"\b(bra[çc]o|antebra[çc]o|m[ãa]o|ombro|joelho|coluna|boina|bigode|cabe[çc]a|"
-    r"bota|cotovelo|punho|dedo|peito|p[ée]s|passo|quadril|nuca|nariz|sobrancelha|"
-    r"queixo|l[áa]bio|boca|dorso|palma|pesco[çc]o|pulinho|agacha|inclina|dobra a "
-    r"cintura|estufa|apruna|recua|estende|ergue|abaixa|gira|vira)\b", re.I)
+    r"\b(bra[çc]os?|antebra[çc]os?|m[ãa]os?|ombros?|joelhos?|coluna|boina|bigode|"
+    r"cabe[çc]as?|botas?|cotovelos?|punhos?|dedos?|peito|p[ée]s|passos?|quadril|"
+    r"nuca|nariz|sobrancelha|queixo|l[áa]bios?|boca|dorso|palmas?|pesco[çc]o|"
+    r"pulinho|agacha|inclina|dobra a cintura|estufa|apruna|recua|estende|ergue|"
+    r"abaixa|gira|vira|pin[çc]a)\b", re.I)
 
 
 def _palavras(txt):
@@ -440,14 +451,17 @@ def validar_renderizavel(ep):
                 avisos.append("[%s] reação sem som não-verbal (suspiro/resfôlego) no soundscape." % i)
 
         # g) continuidade de estado
+        # 02/12/2026: emenda REAL — estado_in(N) == estado_out(N-1) (mesma
+        # semântica da cadeia bloqueante da montage). O legado comparava in e
+        # out DO MESMO clipe, o que não mede emenda nenhuma.
         ei = str(s.get("estado_in", "")).strip()
         eo = str(s.get("estado_out", "")).strip()
         if not ei or not eo:
             avisos.append("[%s] falta estado_in/estado_out - sem isso o clipe não emenda." % i)
-        elif anterior_out is not None and ei.split()[:3] != eo.split()[:3]:
+        elif anterior_out is None or ei.split()[:3] == anterior_out.split()[:3]:
             continuidade_ok += 1
-        elif anterior_out is None:
-            continuidade_ok += 1
+        else:
+            avisos.append("[%s] estado_in não emenda com o estado_out anterior." % i)
         anterior_out = eo
 
     # h) variedade de física
