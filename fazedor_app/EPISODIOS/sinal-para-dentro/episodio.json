@@ -1,0 +1,279 @@
+{
+  "titulo": "SINAL PARA DENTRO",
+  "logline": "Numa oficina naval, TÉO mede o disco de sinalização em vez da sede do difusor, e JUCA acaba instalando uma luz que sinaliza para dentro da própria caixa.",
+  "canon": "teo_juca_v1",
+  "setor": "Manutenção elétrica portuária militar",
+  "servico": "Repor a luz da bandeja de inspeção instalando o difusor de vidro da luminária de bancada.",
+  "cliente": "Capitã de manutenção naval e oficial de sinalização da oficina.",
+  "premissa_simples": "Dois clientes pedem direções opostas para a mesma luz: a capitã indica a bandeja baixa; o oficial quer iluminar o disco alto.",
+  "mecanismo": "TÉO toma a largura do disco alto como medida do serviço. JUCA substitui o difusor por uma maquete larga que entala no carro, bloqueia a luz baixa e a devolve para dentro da caixa.",
+  "solucao_errada": "Usar a largura do disco como medida para escolher um refletor improvisado, no lugar do difusor que já iluminava a bandeja.",
+  "escalada": [
+    "objeto"
+  ],
+  "degrau_final": "objeto",
+  "callback_object": "maquete sanfonada",
+  "payoff_visual": "A caixa faz um sinal luminoso para o seu próprio teto enquanto o disco do oficial continua apagado. A maquete se enrola com a chama e assenta carbonizada na sede numa curva larga e torta; o facho baixo volta alargado por essa crosta, maior do que o ponto original, e ilumina a nota fiscal inteira, não só um canto.",
+  "otimismo_final": "A capitã enfim tem luz larga na bandeja, agora maior do que o ponto de antes. TÉO entrega a nota com toda a formalidade, e JUCA baixa os ombros, satisfeito com o serviço.",
+  "set_historia": "SET: Claymation interior of a naval maintenance workshop. A heavy steel inspection bench fills the frame: a rectangular steel lamp box sits closed on the bench, its front face a glazed pane and a LOW GLAZED OUTLET at its rear base aiming at the ceramic tray; inside, a sealed lamp pod keeps a small amber clay nub always lit. The box top carries a sliding steel carrier on side guides whose SEAT DROPS THROUGH A SLOT AND SITS DIRECTLY OVER THE NUB AND THE LOW OUTLET; a fixed guide lip stands above the rail. To the rear of the bench, a shallow ceramic inspection tray stands low, and above it a tall dark glass signal disk rises on a steel collar. A wooden ledge on the left holds a folded blank invoice; a wooden ledge on the right holds props. Amber worklight grazes the steel edges; the rest of the workshop stays dim.",
+  "continuidade": [
+    "TÉO permanece à esquerda com a régua de aço; a nota fiscal dobrada fica na bancada até o clipe 6, quando ele a entrega.",
+    "JUCA permanece à direita e opera o carro de aço, o difusor e a maquete sanfonada.",
+    "A caixa de aço fechada, o carro e a sede de aço permanecem na bancada; todo o dano acumula dentro da caixa.",
+    "A capitã fica atrás à esquerda junto à bandeja de cerâmica; o oficial fica atrás à direita junto ao disco alto; nenhum dos dois ajuda.",
+    "O pod de luz selado nunca se apaga: o ponto âmbar permanece aceso do início ao fim."
+  ],
+  "assinatura": "TÉO entrega a nota fiscal à capitã, que segura o papel sem escrita visível no pontinho de luz da bandeja.",
+  "objetos_plantados": [
+    {
+      "objeto": "caixa de aço da luminária",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "carro de aço",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "módulo de luz selado",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "bandeja de cerâmica",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "disco de sinalização",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "régua de aço",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 5
+    },
+    {
+      "objeto": "difusor de vidro",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 4
+    },
+    {
+      "objeto": "maquete sanfonada",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "nota fiscal",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    },
+    {
+      "objeto": "saída baixa de vidro",
+      "plantado_no_clipe": 1,
+      "pago_no_clipe": 6
+    }
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "dur": 10,
+      "estagio": "LIGACAO",
+      "estado_in": "TEO is on the left and JUCA is on the right; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is at its outer stop and empty; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the steel ruler and blank invoice lie on the left ledge; the glass diffuser and folded foil-faced accordion card lie on the right ledge.",
+      "estado_out": "TEO is on the left with the steel ruler in his left hand and JUCA is on the right with his right hand free; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is at its outer stop and empty; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the blank invoice lies on the left ledge; the glass diffuser and folded foil-faced accordion card lie on the right ledge.",
+      "herda_de": "",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Open wide on the inspection bench, with TEO left and JUCA right. The empty carrier sits at its outer stop. The amber nub shows through the pane. The steel ruler and blank invoice are visible on the left ledge, the glass diffuser and folded foil-faced accordion card on the right. At the rear, the naval captain raps the ceramic tray beside the small pool of light. The signal officer taps the high dark disk and frames it with raised hands."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a same-side medium view, TEO lifts the steel ruler with his left hand and lets its tip click against the low steel cheek. JUCA plants his right palm on the wooden ledge, dips his shoulders toward the tray, then straightens toward the high disk without moving that palm. The clients keep their hands at opposite heights."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Use a low oblique view from the same side. The captain hovers both palms over the tray while the officer stretches his arms high. JUCA presses one foil-faced fold with his right index finger and lets it spring back. It throws a tiny flash onto his palm, nowhere near the disk. He draws his hand back and squares his shoulders."
+        }
+      ],
+      "gag": "Os dois pedidos puxam os ombros de JUCA para alturas opostas; a única coisa que brilha é a palma dele.",
+      "objeto_gag": "maquete sanfonada",
+      "fisica": "flexão com retorno elástico",
+      "reacao": "TÉO baixa o cotovelo para apontar a régua; JUCA alterna a inclinação dos ombros e termina com o peito estufado.",
+      "som": "Nós de argila batem secos na bandeja de cerâmica; dedo de argila dá um tique agudo no disco de vidro; ponta da régua de aço estala contra a lateral de aço; palma de argila bate surda na madeira; dobra laminada farfalha sob o dedo.",
+      "overall_soundscape": "Clay knuckles rap dryly on the ceramic tray; a clay fingertip ticks sharply against the glass signal disk; the steel ruler tip clicks against the steel case cheek; a clay palm thuds on the wooden ledge; the foil-faced card rustles briefly under a fingertip.",
+      "non_diegetic_music": "Sparse pizzicato cello alternates a low note and a high note in a quiet two-beat pulse.",
+      "causa": "O disco alto está apagado e a bandeja tem só um ponto de luz; cada cliente indica onde quer o foco.",
+      "efeito": "TÉO pega a régua e a maquete devolve um flash à palma de JUCA antes de voltar à forma inicial na bancada.",
+      "payoff": "Os braços dos clientes continuam fixos em alturas opostas quando JUCA se apruma como se já tivesse entendido os dois.",
+      "escala": "objeto"
+    },
+    {
+      "n": 2,
+      "dur": 10,
+      "estagio": "CHEGADA",
+      "estado_in": "TEO is on the left with the steel ruler in his left hand and JUCA is on the right with his right hand free; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is at its outer stop and empty; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the blank invoice lies on the left ledge; the glass diffuser and folded foil-faced accordion card lie on the right ledge.",
+      "estado_out": "TEO is on the left with the steel ruler in his left hand and JUCA is on the right with his right hand on the carrier handle; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is shut with the glass diffuser seated; the sealed lamp pod is on, its amber nub glows and a broad pool lights the tray; the blank invoice lies on the left ledge; the folded foil-faced accordion card lies on the right ledge.",
+      "herda_de": "steel carrier is at its outer stop and empty",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Begin wide from the same axis. TEO draws the steel ruler lightly along the fixed outer guide. Across the bench, JUCA tips the glass diffuser onto its rim with his right hand so it knocks once on the wood, then lifts it toward the empty carrier. The folded foil-faced accordion card stays on the ledge."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "From a same-side medium angle, TEO shifts his left hand along the outside of the guide and holds the ruler level with the seat. JUCA lowers the glass diffuser with his right hand until its rim clinks into the steel recess. He releases the seated glass, grips the handle with that hand and slides the carrier shut against its stop."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Frame the tray and the disk together. As the glass moves into the light path, the little spot spreads across the ceramic tray. The captain opens her hand over the pool and her shoulders ease on one soft sigh. The officer lifts one elbow to frame the disk, which remains dark. JUCA keeps his right hand on the handle."
+        }
+      ],
+      "gag": "A luz se abre na bandeja, mas o cotovelo do oficial sobe como se o disco ainda estivesse esperando a sua vez.",
+      "objeto_gag": "difusor de vidro",
+      "fisica": "encaixe em sede rígida",
+      "reacao": "A capitã solta os ombros e abre a mão no facho; o oficial torna a levantar o cotovelo junto ao disco.",
+      "causa": "Com o carro de aço vazio no batente externo, TÉO alinha a régua à sede e JUCA pode assentar o difusor correto.",
+      "efeito": "O carro fecha com o difusor assentado, e o ponto estreito vira uma área iluminada na bandeja.",
+      "payoff": "A capitã já consegue usar a luz, mas o oficial repete o pedido junto ao disco que continua escuro.",
+      "som": "Régua de aço raspa de leve a guia de aço; difusor de vidro bate seco na madeira ao virar sobre a borda; vidro tilinta no encaixe de aço; carro de aço raspa na guia; aro de aço estala no batente; a capitã solta um suspiro baixo sobre a bandeja iluminada.",
+      "overall_soundscape": "The steel ruler scrapes lightly along the steel guide; the glass diffuser knocks against the wooden ledge as it tips up; glass clinks into the steel seat; the steel carrier rasps along its guide; its steel rim clicks against the stop; the captain gives a soft sigh as her hand opens over the tray.",
+      "non_diegetic_music": "Muted marimba plays three evenly spaced notes and leaves one beat open.",
+      "escala": "objeto"
+    },
+    {
+      "n": 3,
+      "dur": 10,
+      "estagio": "PRIMEIRA_FALHA",
+      "estado_in": "TEO is on the left with the steel ruler in his left hand and JUCA is on the right with his right hand on the carrier handle; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is shut with the glass diffuser seated; the sealed lamp pod is on, its amber nub glows and a broad pool lights the tray; the blank invoice lies on the left ledge; the folded foil-faced accordion card lies on the right ledge.",
+      "estado_out": "TEO is on the left with the steel ruler in his left hand at the signal disk and JUCA is on the right with his right hand on the carrier handle; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is at its outer stop with the glass diffuser seated; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the blank invoice lies on the left ledge; the folded foil-faced accordion card lies on the right ledge.",
+      "herda_de": "high dark signal disk",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Hold the same wide framing. The captain lowers a palm toward the lit tray. Above it the officer taps the glass of the dark signal disk with one knuckle, then spreads his hands around its full width. TEO turns the ruler from the low guide toward the raised hands."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a same-side medium view, TEO brings the ruler up in his left hand, taps the steel collar and runs the ruler across the width of the dark disk. JUCA cocks his right elbow upward and tips the carrier as if to aim the beam upward; the rail only runs sideways, so the seated diffuser slides out of the beam and the broad pool contracts to a small spot in the tray."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "A short sideways track keeps the small spot below the officer's raised palms. The captain lowers both palms to the narrow beam. TEO holds the ruler at the disk while JUCA straightens with his right hand still on the carrier handle. The signal disk remains dark."
+        }
+      ],
+      "gag": "O cotovelo de JUCA sobe, mas o carro só corre de lado: em vez de subir, a luz encolhe.",
+      "objeto_gag": "carro de aço",
+      "fisica": "deslizamento lateral",
+      "reacao": "A capitã aproxima as palmas do ponto restante; JUCA ergue o cotovelo antes de esticar a coluna com a mão ainda na alça.",
+      "causa": "O oficial insiste no disco alto apagado. TÉO passa a medir sua largura; JUCA tenta girar a luz inclinando o carro, mas o trilho só corre de lado, e o difusor correto sai do facho.",
+      "efeito": "O carro volta ao batente externo com o difusor ainda assentado; fora do facho, o vidro deixa de espalhar a luz pela bandeja.",
+      "payoff": "O disco ganha a atenção e a régua de TÉO, mas continua sem ganhar luz.",
+      "som": "Nó de argila dá um tique agudo no disco de vidro; régua de aço bate no aro de aço; carro de aço raspa ao correr para fora; ressalto de aço bate seco no batente externo.",
+      "overall_soundscape": "A clay knuckle gives the glass disk a sharp tick; the steel ruler taps the steel collar; the steel carrier rasps along its guide on the way out; its steel shoulder clacks against the outer stop.",
+      "non_diegetic_music": "A quiet bass clarinet climbs two clipped notes and settles on one low beat.",
+      "escala": "objeto"
+    },
+    {
+      "n": 4,
+      "dur": 10,
+      "estagio": "JEITINHO",
+      "estado_in": "TEO is on the left with the steel ruler in his left hand at the signal disk and JUCA is on the right with his right hand on the carrier handle; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is at its outer stop with the glass diffuser seated; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the blank invoice lies on the left ledge; the folded foil-faced accordion card lies on the right ledge.",
+      "estado_out": "TEO is on the left with the steel ruler in his left hand at the signal disk and JUCA is on the right with his right hand on the carrier handle; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is partly in with the foil-faced accordion card seated and its upper fold against the guide lip; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the blank invoice lies on the left ledge; the glass diffuser lies on the right ledge.",
+      "herda_de": "steel carrier is at its outer stop with the glass diffuser seated",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Start wide with the exposed carrier on the right. The signal officer again spreads his arms around the disk. TEO leans over the outer collar, occupied with his ruler. JUCA releases the handle, lifts the glass diffuser from its steel seat with his right hand and sets the glass flat on the wooden ledge beside the folded card."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a medium view along the same axis, TEO slides his ruler along the lower edge of the disk, with the solid left cheek blocking his view of the carrier. JUCA takes the foil-faced accordion card in his right hand, drags its lower fold along the wood until it opens, then rocks the card's spine into the vacant steel seat."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Frame the right guide from the front, with the small spot visible behind it. JUCA shifts his right hand onto the handle and feeds the carrier in a short way. The high fold hits the guide lip and stops the slide. JUCA leans his shoulder behind his planted palm and gives one low breathy grunt. The glass diffuser stays on the ledge."
+        }
+      ],
+      "gag": "Ao ver os braços abertos lá em cima, JUCA escolhe a peça mais larga disponível, embora ela seja só uma maquete.",
+      "objeto_gag": "maquete sanfonada",
+      "fisica": "abertura por giro da dobra",
+      "reacao": "TÉO inclina o tronco sobre a régua; JUCA encaixa o ombro atrás da palma quando a dobra encontra resistência.",
+      "causa": "O carro está no batente externo com o difusor ao alcance; enquanto TÉO mede o disco, JUCA toma a largura indicada pelo oficial como requisito da peça.",
+      "efeito": "O vidro fica no apoio de madeira, a maquete ocupa sua sede e a dobra alta encontra o lábio da guia com o carro ainda entreaberto.",
+      "payoff": "O público vê a troca inteira e a dobra entalar; TÉO, ocupado atrás da lateral de aço, só tem o disco no campo de visão.",
+      "som": "Difusor de vidro raspa na sede de aço ao sair; vidro bate baixo no apoio de madeira; cartão laminado farfalha ao abrir sobre a madeira; lombada de cartão bate no encaixe de aço; carro de aço raspa na guia no começo do curso; JUCA solta um grunhido baixo e breve.",
+      "overall_soundscape": "The glass diffuser scrapes its steel seat as it lifts; glass knocks softly on the wooden ledge; the foil-faced card rustles against the wood as its fold opens; the card spine taps into the steel seat; the steel carrier rasps along the guide as it starts in; JUCA gives one low breathy grunt as the fold catches.",
+      "non_diegetic_music": "Muted plucked strings keep a light, uneven three-note pulse.",
+      "escala": "objeto"
+    },
+    {
+      "n": 5,
+      "dur": 10,
+      "estagio": "ESCALADA",
+      "estado_in": "TEO is on the left with the steel ruler in his left hand at the signal disk and JUCA is on the right with his right hand on the carrier handle; the naval captain is rear left at the ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is partly in with the foil-faced accordion card seated and its upper fold against the guide lip; the sealed lamp pod is on, its amber nub glows and a small spot falls in the tray; the blank invoice lies on the left ledge; the glass diffuser lies on the right ledge.",
+      "estado_out": "TEO is on the left with both hands free and JUCA is on the right with his hands off the carrier, facing the signal officer; the naval captain is rear left at the dark ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is shut with the foil-faced accordion card buckled in its seat, its free corner bowed above the amber nub; the sealed lamp pod is on, its amber nub glows and a bright patch lights the inner roof; the low glazed outlet is masked; the steel ruler and blank invoice lie on the left ledge; the glass diffuser lies on the right ledge.",
+      "herda_de": "upper fold against the guide lip",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Keep the wide bench framing. Through the pane, the card spine sits in the steel recess and the upper fold bears against the fixed guide lip. The captain holds a palm low over the small spot. The officer holds his palms high at the disk. JUCA shifts his weight forward behind his right hand."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "In a medium cut on the same axis, TEO runs his ruler across the disk's outer steel collar while JUCA pushes the carrier with his right palm. The guide lip arrests the upper fold. With its spine held in the moving seat, the card buckles and its free corner bows toward the amber nub without touching it. The steel rim meets the frame and shuts the slot."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Frame the pane and the rear tray in a same-side oblique. The buckled foil face masks the low glazed outlet and throws a bright patch onto the inner roof. The tray loses its spot; the outside disk stays dark. TEO lays the ruler on the left ledge. JUCA takes his hand off the handle and turns his shoulders toward the signal officer, away from the pane."
+        }
+      ],
+      "gag": "JUCA consegue mandar a luz para cima: ela ilumina o teto da caixa, do lado de dentro.",
+      "objeto_gag": "maquete sanfonada",
+      "fisica": "flambagem sob pressão",
+      "reacao": "TÉO pousa a régua com o cotovelo rente ao corpo; JUCA tira a mão da alça e se vira de peito aberto para o oficial.",
+      "causa": "A dobra alta está presa contra o lábio da guia. JUCA força o curso do carro em vez de recuar.",
+      "efeito": "O carro fecha; a maquete flambada tapa a saída baixa, reflete no teto interno e deixa um canto livre suspenso sobre o ressalto luminoso.",
+      "payoff": "O clarão sobe no lugar errado justamente quando JUCA se vira para o oficial, sem ver a dobra suspensa atrás do vidro.",
+      "som": "Régua de aço dá tiques no aro de aço; carro de aço raspa na guia sob a pressão; cartão range seco contra o lábio de aço; aro de aço bate firme na moldura; régua de aço toca a madeira com um estalo curto.",
+      "overall_soundscape": "The steel ruler ticks across the disk's steel collar; the steel carrier scrapes its guide under pressure; the card gives a rising dry creak against the steel lip; the steel rim clacks against the frame; the steel ruler taps the wooden ledge as TEO puts it down.",
+      "non_diegetic_music": "Muted viola plays a quiet rising figure in three short notes and leaves the fourth beat empty.",
+      "escala": "objeto"
+    },
+    {
+      "n": 6,
+      "dur": 10,
+      "estagio": "CLIMAX",
+      "estado_in": "TEO is on the left with both hands free and JUCA is on the right with his hands off the carrier, facing the signal officer; the naval captain is rear left at the dark ceramic tray and the signal officer rear right at the high dark signal disk; the steel carrier is shut with the foil-faced accordion card buckled in its seat, its free corner bowed above the amber nub; the sealed lamp pod is on, its amber nub glows and a bright patch lights the inner roof; the low glazed outlet is masked; the steel ruler and blank invoice lie on the left ledge; the glass diffuser lies on the right ledge.",
+      "estado_out": "... the steel carrier is shut; the charred foil-faced accordion card is curled back in its seat as a wide, misshapen scorched lens and the flame is out; the front pane is intact; the sealed lamp pod is on and the low glazed outlet is clear, throwing a broad scorched-edged pool across the ceramic tray; the steel ruler lies on the left ledge and the glass diffuser lies on the right ledge.",
+      "herda_de": "free corner bowed above the amber nub",
+      "planos": [
+        {
+          "t": "00:00.000",
+          "texto": "Preserve the wide composition, then ease toward the front pane without crossing the axis. The carrier is shut. The unsupported corner of the bowed card sags until it touches the fixed amber clay nub and stops there. A dark line runs into the first fold from that point, and a stubby flame opens behind the pane. The solid rear fascia hides it from the clients."
+        },
+        {
+          "t": "00:03.500",
+          "texto": "TEO lifts the blank invoice with his left hand and turns toward the captain as JUCA raises both forearms toward the signal officer. Behind the pane, flame crosses every fold of the accordion card. The folds curl back in the seat, clearing the low glazed outlet, and a small spot returns to the tray. The orange glow fills the inner roof while the high disk stays dark."
+        },
+        {
+          "t": "00:07.000",
+          "texto": "Hold a same-side medium view with the pane, tray and disk in frame. The last flame shrinks and goes out on the curled char in the closed carrier. The captain pinches the blank invoice from TEO's left fingers and lowers it into the tiny pool of light. JUCA drops his shoulders on a soft sigh while the officer keeps his palms spread around the dark disk."
+        }
+      ],
+      "gag": "A maquete enfim vira um sinal, mas para dentro da caixa; a luz útil volta por acaso, do tamanho de um selo na nota fiscal.",
+      "objeto_gag": "maquete sanfonada",
+      "fisica": "combustão localizada com retração das dobras",
+      "reacao": "A capitã pinça o papel e o baixa até achar o ponto de luz; JUCA relaxa os ombros enquanto o oficial ainda sustenta os braços ao redor do disco.",
+      "causa": "O canto livre curvado acima do ressalto luminoso cede pelo próprio peso até encostar nele; a chama nasce no ponto de contato.",
+      "efeito": "A chama percorre toda a maquete sem sair da caixa. As dobras se enrolam, liberam a saída baixa e ficam carbonizadas na sede; a chama se apaga e o vidro permanece intacto.",
+      "payoff": "O oficial ganha um clarão alto do lado errado, só para a caixa. Sem ver a chama, a capitã recebe de TÉO a nota fiscal no facho baixo que voltou por acaso.",
+      "som": "Cartão range baixo quando o canto cede; fibras do cartão crepitam a partir do contato; lâmina da maquete estala de leve ao se enrolar; papel roça dedos de argila na entrega; JUCA solta um suspiro curto.",
+      "overall_soundscape": "The card creaks softly as its free corner settles; card fibers crackle dryly from the point of contact; the foil face gives a crisp crinkle as its folds curl; paper brushes clay fingers during the handoff; JUCA gives one short sigh as his shoulders settle.",
+      "non_diegetic_music": "Soft celesta and pizzicato bass play a spare two-note figure, leave one beat empty, then land on a quiet closing chord.",
+      "escala": "objeto"
+    }
+  ]
+}

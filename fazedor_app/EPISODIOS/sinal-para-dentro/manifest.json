@@ -1,0 +1,38 @@
+[
+  {
+    "n": 1,
+    "estagio": "LIGACAO",
+    "video_length": "10s",
+    "chars": 4111
+  },
+  {
+    "n": 2,
+    "estagio": "CHEGADA",
+    "video_length": "10s",
+    "chars": 4047
+  },
+  {
+    "n": 3,
+    "estagio": "PRIMEIRA_FALHA",
+    "video_length": "10s",
+    "chars": 3926
+  },
+  {
+    "n": 4,
+    "estagio": "JEITINHO",
+    "video_length": "10s",
+    "chars": 4178
+  },
+  {
+    "n": 5,
+    "estagio": "ESCALADA",
+    "video_length": "10s",
+    "chars": 4254
+  },
+  {
+    "n": 6,
+    "estagio": "CLIMAX",
+    "video_length": "10s",
+    "chars": 4209
+  }
+]
